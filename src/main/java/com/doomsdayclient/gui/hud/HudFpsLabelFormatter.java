@@ -1,0 +1,32 @@
+package com.doomsdayclient.gui.hud;
+
+import com.doomsdayclient.gui.render.UiRenderHelper;
+import com.doomsdayclient.text.ProtectedStringBuilder;
+import com.doomsdayclient.text.StringTable;
+
+public final class HudFpsLabelFormatter extends HudLabeledMetricFormatter {
+  private ProtectedStringBuilder protectedStringBuilder = new ProtectedStringBuilder();
+
+  public HudFpsLabelFormatter(HudFpsElement hudFpsElement) {
+    super(hudFpsElement, null);
+    super.protectedCharSequence = this.protectedStringBuilder;
+  }
+
+  @Override
+  public final void execute() {
+    this.protectedStringBuilder.append2();
+    this.protectedStringBuilder.appendInt(super.hudMetricElement.hud.getInt());
+    this.protectedStringBuilder.appendChar(' ');
+    this.protectedStringBuilder.appendProtectedCharSeque(StringTable.STR_FPS2);
+  }
+
+  @Override
+  public final int findInt(UiRenderHelper uiRenderHelper) {
+    return super.hudMetricElement.getAbstractFontRender().getInt(super.protectedCharSequence);
+  }
+
+  @Override
+  public final int getInt(UiRenderHelper uiRenderHelper) {
+    return super.hudMetricElement.getAbstractFontRender().getInt();
+  }
+}

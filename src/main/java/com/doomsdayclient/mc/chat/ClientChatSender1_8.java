@@ -1,0 +1,13 @@
+package com.doomsdayclient.mc.chat;
+
+import com.doomsdayclient.util.concurrent.LockGuard;
+import net.minecraft.obf.MC_CLASSAA;
+
+public class ClientChatSender1_8 extends ClientChatSender {
+  public MC_CLASSAA mcAA = MC_CLASSAA.MC_METHODAA();
+
+  @Override
+  public void setLockGuard(LockGuard lockGuard) {
+    this.mcAA.MC_METHODOL(lockGuard);
+  }
+}

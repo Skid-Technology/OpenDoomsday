@@ -1,0 +1,43 @@
+package com.doomsdayclient.render.font;
+
+public final class FontAsciiTable {
+  public static int index;
+  public static int count;
+  public static int size;
+  public static int length;
+  public static int capacity;
+  public static int offset;
+  public static int delay;
+  public static int ticks;
+  public static int color;
+  public static int width;
+  public static int height;
+  public static int x;
+  public static int y;
+  public static int z;
+  public static int keyCode = ++FontAsciiTable.index12 | 32768;
+  public static int button;
+  public static int slot;
+  public static int mode;
+  public static int state;
+  public static int flags;
+  public static int limit;
+  public static int step;
+  public static int depth;
+  public static int level;
+  public static int priority;
+  public static int port;
+  public static int timeout;
+  public static int version;
+  public static int index2;
+  public static int index3;
+  public static int index4;
+  public static int index5;
+  public static int index6;
+  public static int index7;
+  public static int index8;
+  public static int index9;
+  public static int index10;
+  public static int index11;
+  private static int index12;
+}

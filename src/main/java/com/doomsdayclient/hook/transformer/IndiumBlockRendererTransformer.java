@@ -1,0 +1,177 @@
+package com.doomsdayclient.hook.transformer;
+
+import com.doomsdayclient.ClientState;
+import com.doomsdayclient.DoomsDay;
+import com.doomsdayclient.MinecraftVersion;
+import com.doomsdayclient.hook.ClassTransformer;
+import com.doomsdayclient.hook.HookCallEmitter;
+import com.doomsdayclient.hook.HookRegistry;
+import com.doomsdayclient.lib.asm.ClassReader;
+import com.doomsdayclient.lib.asm.ClassWriter;
+import com.doomsdayclient.lib.asm.Type;
+import com.doomsdayclient.lib.asm.tree.AbstractInsnNode;
+import com.doomsdayclient.lib.asm.tree.ClassNode;
+import com.doomsdayclient.lib.asm.tree.FieldInsnNode;
+import com.doomsdayclient.lib.asm.tree.InsnList;
+import com.doomsdayclient.lib.asm.tree.InsnNode;
+import com.doomsdayclient.lib.asm.tree.JumpInsnNode;
+import com.doomsdayclient.lib.asm.tree.LabelNode;
+import com.doomsdayclient.lib.asm.tree.MethodInsnNode;
+import com.doomsdayclient.lib.asm.tree.MethodNode;
+import com.doomsdayclient.lib.asm.tree.VarInsnNode;
+import com.doomsdayclient.text.StringTable;
+
+public final class IndiumBlockRendererTransformer extends ClassTransformer {
+  public IndiumBlockRendererTransformer(HookRegistry hookRegistry2, DoomsDay doomsDay2) {
+    super(
+        resolveClassMapping(ClientState.dragging, StringTable.protectedString124),
+        hookRegistry2,
+        doomsDay2);
+  }
+
+  private static String getString(DoomsDay doomsDay2) {
+    if (doomsDay2.clientState.minecraftVersion.matchesMinecraftVersion(
+        MinecraftVersion.V1_16, MinecraftVersion.V1_16_5)) {
+      return doomsDay2.bootstrapContext.getClassMappings_1_16().mappedClass77.string;
+    } else {
+      return doomsDay2.clientState.minecraftVersion.matchesMinecraftVersion(
+              MinecraftVersion.V1_17, MinecraftVersion.V26_3)
+          ? doomsDay2.bootstrapContext.getClassMappings_1_8_().mappedClass11.string
+          : null;
+    }
+  }
+
+  private static String findString(DoomsDay doomsDay2) {
+    if (doomsDay2.clientState.minecraftVersion.matchesMinecraftVersion(
+        MinecraftVersion.V1_16, MinecraftVersion.V1_16_5)) {
+      return doomsDay2.bootstrapContext.getClassMappings_1_16().mappedClass76.string;
+    } else {
+      return doomsDay2.clientState.minecraftVersion.matchesMinecraftVersion(
+              MinecraftVersion.V1_17, MinecraftVersion.V26_3)
+          ? doomsDay2.bootstrapContext.getClassMappings_1_8_().mappedClass13.string
+          : null;
+    }
+  }
+
+  @Override
+  public final byte[] getByteArray(byte[] bytes) {
+    ClassReader classReader = new ClassReader(bytes);
+    ClassNode classNode = new ClassNode();
+    classReader.applyClassVisitor(classNode, 0);
+    int count = 0;
+
+    for (int list12Index = 0; list12Index < classNode.list12.size(); list12Index++) {
+      MethodNode methodNode = (MethodNode) classNode.list12.get(list12Index);
+      if (StringTable.STR_RENDERQUAD.checkString(methodNode.string)) {
+        count++;
+      }
+    }
+
+    for (int list12Index2 = 0; list12Index2 < classNode.list12.size(); list12Index2++) {
+      MethodNode methodNode2;
+      int typeArrayLength =
+          Type.getTypeArray((methodNode2 = (MethodNode) classNode.list12.get(list12Index2)).string2)
+              .length;
+      if (StringTable.STR_RENDERQUAD.checkString(methodNode2.string)
+          && (typeArrayLength == 2 || count == 1)) {
+        HookCallEmitter hookCallEmitter87 = super.hookRegistry.hookCallEmitter87;
+
+        for (AbstractInsnNode index = methodNode2.insnList.getAbstractInsnNode();
+            index != null;
+            index = index.getAbstractInsnNode2()) {
+          if (index instanceof MethodInsnNode) {
+            InsnList insnList = new InsnList();
+            MethodInsnNode methodInsnNode = (MethodInsnNode) index;
+            if (StringTable.STR_SHADEQUAD.checkString(methodInsnNode.string2)) {
+              if (hookCallEmitter87.isActive()) {
+                typeArrayLength = this.computeInt(methodNode2, insnList, hookCallEmitter87);
+                LabelNode labelNode = new LabelNode();
+                insnList.setAbstractInsnNode(new JumpInsnNode(198, labelNode));
+                insnList.setAbstractInsnNode(new VarInsnNode(25, typeArrayLength));
+                insnList.setAbstractInsnNode(new VarInsnNode(25, 0));
+                insnList.setAbstractInsnNode(
+                    new FieldInsnNode(
+                        180,
+                        classNode.string,
+                        StringTable.STR_BLOCKINFO.readString(),
+                        StringTable.STR_LLINK_INFRA_INDIUM_RENDERER_RENDER.readString()));
+                insnList.setAbstractInsnNode(
+                    new FieldInsnNode(
+                        180,
+                        StringTable.protectedString125.readString(),
+                        StringTable.STR_BLOCKSTATE.readString(),
+                        "L" + getString(super.doomsDay) + ";"));
+                insnList.setAbstractInsnNode(new VarInsnNode(25, 0));
+                insnList.setAbstractInsnNode(
+                    new FieldInsnNode(
+                        180,
+                        classNode.string,
+                        StringTable.STR_BLOCKINFO.readString(),
+                        StringTable.STR_LLINK_INFRA_INDIUM_RENDERER_RENDER.readString()));
+                insnList.setAbstractInsnNode(
+                    new FieldInsnNode(
+                        180,
+                        StringTable.protectedString125.readString(),
+                        StringTable.STR_BLOCKPOS.readString(),
+                        "L" + findString(super.doomsDay) + ";"));
+                insnList.setAbstractInsnNode(
+                    new MethodInsnNode(
+                        185,
+                        "java/util/function/BiFunction",
+                        "apply",
+                        "(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"));
+                insnList.setAbstractInsnNode(new JumpInsnNode(198, labelNode));
+                insnList.setAbstractInsnNode(new InsnNode(177));
+                insnList.setAbstractInsnNode(labelNode);
+              } else {
+                insnList.setAbstractInsnNode(new VarInsnNode(25, 0));
+                insnList.setAbstractInsnNode(
+                    new FieldInsnNode(
+                        180,
+                        classNode.string,
+                        StringTable.STR_BLOCKINFO.readString(),
+                        StringTable.STR_LLINK_INFRA_INDIUM_RENDERER_RENDER.readString()));
+                insnList.setAbstractInsnNode(
+                    new FieldInsnNode(
+                        180,
+                        StringTable.protectedString125.readString(),
+                        StringTable.STR_BLOCKSTATE.readString(),
+                        "L" + getString(super.doomsDay) + ";"));
+                insnList.setAbstractInsnNode(new VarInsnNode(25, 0));
+                insnList.setAbstractInsnNode(
+                    new FieldInsnNode(
+                        180,
+                        classNode.string,
+                        StringTable.STR_BLOCKINFO.readString(),
+                        StringTable.STR_LLINK_INFRA_INDIUM_RENDERER_RENDER.readString()));
+                insnList.setAbstractInsnNode(
+                    new FieldInsnNode(
+                        180,
+                        StringTable.protectedString125.readString(),
+                        StringTable.STR_BLOCKPOS.readString(),
+                        "L" + findString(super.doomsDay) + ";"));
+                insnList.setHookCallEmitter(hookCallEmitter87);
+                LabelNode labelNode2 = new LabelNode();
+                insnList.setAbstractInsnNode(new JumpInsnNode(153, labelNode2));
+                insnList.setAbstractInsnNode(new InsnNode(177));
+                insnList.setAbstractInsnNode(labelNode2);
+              }
+
+              methodNode2.insnList.applyAbstractInsnNode(index, insnList);
+              break;
+            }
+          }
+        }
+      }
+    }
+
+    ClassWriter classWriter = new ClassWriter(classReader, 2);
+    classNode.setClassWriter(classWriter);
+    return classWriter.getByteArray();
+  }
+
+  @Override
+  public final boolean isActive() {
+    return (ClientState.dragging && !super.hookRegistry.hookCallEmitter87.enabled);
+  }
+}

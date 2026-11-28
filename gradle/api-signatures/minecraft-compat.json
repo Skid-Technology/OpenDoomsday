@@ -1,0 +1,1315 @@
+{
+  "classes": [
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/mojang/authlib/GameProfile",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "(Ljava/util/UUID;Ljava/lang/String;)V"
+        },
+        {
+          "access": 1,
+          "name": "getName",
+          "descriptor": "()Ljava/lang/String;"
+        },
+        {
+          "access": 1,
+          "name": "toString",
+          "descriptor": "()Ljava/lang/String;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "dev/tr7zw/entityculling/EntityCullingModBase",
+      "superName": "java/lang/Object",
+      "fields": [
+        {
+          "access": 1,
+          "name": "config",
+          "descriptor": "Ldev/tr7zw/entityculling/versionless/Config;"
+        },
+        {
+          "access": 9,
+          "name": "instance",
+          "descriptor": "Ldev/tr7zw/entityculling/EntityCullingModBase;"
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "dev/tr7zw/entityculling/versionless/Config",
+      "superName": "java/lang/Object",
+      "fields": [
+        {
+          "access": 1,
+          "name": "skipEntityCulling",
+          "descriptor": "Z"
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "me/decce/ixeris/core/glfw/callback_dispatcher/CharCallbackDispatcher",
+      "superName": "java/lang/Object",
+      "fields": [
+        {
+          "access": 1,
+          "name": "lastCallback",
+          "descriptor": "Lorg/lwjgl/glfw/GLFWCharCallbackI;"
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "get",
+          "descriptor": "(J)Lme/decce/ixeris/core/glfw/callback_dispatcher/CharCallbackDispatcher;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "me/decce/ixeris/core/glfw/callback_dispatcher/CharModsCallbackDispatcher",
+      "superName": "java/lang/Object",
+      "fields": [
+        {
+          "access": 1,
+          "name": "lastCallback",
+          "descriptor": "Lorg/lwjgl/glfw/GLFWCharModsCallbackI;"
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "get",
+          "descriptor": "(J)Lme/decce/ixeris/core/glfw/callback_dispatcher/CharModsCallbackDispatcher;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "me/decce/ixeris/core/glfw/callback_dispatcher/CursorPosCallbackDispatcher",
+      "superName": "java/lang/Object",
+      "fields": [
+        {
+          "access": 1,
+          "name": "lastCallback",
+          "descriptor": "Lorg/lwjgl/glfw/GLFWCursorPosCallbackI;"
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "get",
+          "descriptor": "(J)Lme/decce/ixeris/core/glfw/callback_dispatcher/CursorPosCallbackDispatcher;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "me/decce/ixeris/core/glfw/callback_dispatcher/DropCallbackDispatcher",
+      "superName": "java/lang/Object",
+      "fields": [
+        {
+          "access": 1,
+          "name": "lastCallback",
+          "descriptor": "Lorg/lwjgl/glfw/GLFWDropCallbackI;"
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "get",
+          "descriptor": "(J)Lme/decce/ixeris/core/glfw/callback_dispatcher/DropCallbackDispatcher;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "me/decce/ixeris/core/glfw/callback_dispatcher/KeyCallbackDispatcher",
+      "superName": "java/lang/Object",
+      "fields": [
+        {
+          "access": 1,
+          "name": "lastCallback",
+          "descriptor": "Lorg/lwjgl/glfw/GLFWKeyCallbackI;"
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "get",
+          "descriptor": "(J)Lme/decce/ixeris/core/glfw/callback_dispatcher/KeyCallbackDispatcher;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "me/decce/ixeris/core/glfw/callback_dispatcher/MouseButtonCallbackDispatcher",
+      "superName": "java/lang/Object",
+      "fields": [
+        {
+          "access": 1,
+          "name": "lastCallback",
+          "descriptor": "Lorg/lwjgl/glfw/GLFWMouseButtonCallbackI;"
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "get",
+          "descriptor": "(J)Lme/decce/ixeris/core/glfw/callback_dispatcher/MouseButtonCallbackDispatcher;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "me/decce/ixeris/core/glfw/callback_dispatcher/ScrollCallbackDispatcher",
+      "superName": "java/lang/Object",
+      "fields": [
+        {
+          "access": 1,
+          "name": "lastCallback",
+          "descriptor": "Lorg/lwjgl/glfw/GLFWScrollCallbackI;"
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "get",
+          "descriptor": "(J)Lme/decce/ixeris/core/glfw/callback_dispatcher/ScrollCallbackDispatcher;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "me/decce/ixeris/core/glfw/callback_dispatcher/WindowFocusCallbackDispatcher",
+      "superName": "java/lang/Object",
+      "fields": [
+        {
+          "access": 1,
+          "name": "lastCallback",
+          "descriptor": "Lorg/lwjgl/glfw/GLFWWindowFocusCallbackI;"
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "get",
+          "descriptor": "(J)Lme/decce/ixeris/core/glfw/callback_dispatcher/WindowFocusCallbackDispatcher;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/minecraft/SharedConstants",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "getCurrentVersion",
+          "descriptor": "()Lnet/minecraft/WorldVersion;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 1537,
+      "name": "net/minecraft/WorldVersion",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1025,
+          "name": "name",
+          "descriptor": "()Ljava/lang/String;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/minecraft_26_3/SharedConstants",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "getCurrentVersion",
+          "descriptor": "()Lnet/minecraft_26_3/WorldVersion;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 1537,
+      "name": "net/minecraft_26_3/WorldVersion",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1025,
+          "name": "name",
+          "descriptor": "()Ljava/lang/String;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/gl/GlTexture",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "setVulkanImage",
+          "descriptor": "(ILnet/vulkanmod/vulkan/texture/VulkanImage;)V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/gl/VkGlTexture",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "bindIdToImage",
+          "descriptor": "(ILnet/vulkanmod/vulkan/texture/VulkanImage;)V"
+        },
+        {
+          "access": 9,
+          "name": "bindTexture",
+          "descriptor": "(I)V"
+        },
+        {
+          "access": 9,
+          "name": "genTextureId",
+          "descriptor": "()I"
+        },
+        {
+          "access": 9,
+          "name": "getTexture",
+          "descriptor": "(I)Lnet/vulkanmod/gl/VkGlTexture;"
+        },
+        {
+          "access": 9,
+          "name": "setVulkanImage",
+          "descriptor": "(ILnet/vulkanmod/vulkan/texture/VulkanImage;)V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/render/engine/VkGpuBuffer",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "getBuffer",
+          "descriptor": "()Lnet/vulkanmod/vulkan/memory/buffer/Buffer;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/render/engine/VkGpuDevice",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "gpuTextureFromVulkanImage",
+          "descriptor": "(Lnet/vulkanmod/vulkan/texture/VulkanImage;)Lnet/vulkanmod/render/engine/VkGpuTexture;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/render/engine/VkGpuTexture",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "getVulkanImage",
+          "descriptor": "()Lnet/vulkanmod/vulkan/texture/VulkanImage;"
+        },
+        {
+          "access": 1,
+          "name": "glId",
+          "descriptor": "()I"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/vulkan/Renderer",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "beginRenderPass",
+          "descriptor": "(Lnet/vulkanmod/vulkan/framebuffer/RenderPass;Lnet/vulkanmod/vulkan/framebuffer/Framebuffer;)Z"
+        },
+        {
+          "access": 1,
+          "name": "beginRendering",
+          "descriptor": "(Lnet/vulkanmod/vulkan/framebuffer/RenderPass;Lnet/vulkanmod/vulkan/framebuffer/Framebuffer;)Z"
+        },
+        {
+          "access": 1,
+          "name": "endRenderPass",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "endRenderPass",
+          "descriptor": "(Lorg/lwjgl/vulkan/VkCommandBuffer;)V"
+        },
+        {
+          "access": 1,
+          "name": "flushCmds",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "getBoundFramebuffer",
+          "descriptor": "()Lnet/vulkanmod/vulkan/framebuffer/Framebuffer;"
+        },
+        {
+          "access": 1,
+          "name": "getBoundRenderPass",
+          "descriptor": "()Lnet/vulkanmod/vulkan/framebuffer/RenderPass;"
+        },
+        {
+          "access": 9,
+          "name": "getCommandBuffer",
+          "descriptor": "()Lorg/lwjgl/vulkan/VkCommandBuffer;"
+        },
+        {
+          "access": 9,
+          "name": "getInstance",
+          "descriptor": "()Lnet/vulkanmod/vulkan/Renderer;"
+        },
+        {
+          "access": 1,
+          "name": "getMainPass",
+          "descriptor": "()Lnet/vulkanmod/vulkan/pass/MainPass;"
+        },
+        {
+          "access": 1,
+          "name": "getSwapChain",
+          "descriptor": "()Lnet/vulkanmod/vulkan/framebuffer/SwapChain;"
+        },
+        {
+          "access": 9,
+          "name": "isRecording",
+          "descriptor": "()Z"
+        },
+        {
+          "access": 1,
+          "name": "setMainPass",
+          "descriptor": "(Lnet/vulkanmod/vulkan/pass/MainPass;)V"
+        },
+        {
+          "access": 9,
+          "name": "setViewport",
+          "descriptor": "(IIIILorg/lwjgl/system/MemoryStack;)V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/vulkan/device/DeviceManager",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "getGraphicsQueue",
+          "descriptor": "()Lnet/vulkanmod/vulkan/queue/GraphicsQueue;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/vulkan/framebuffer/Framebuffer",
+      "superName": "java/lang/Object",
+      "innerClasses": [
+        {
+          "name": "net/vulkanmod/vulkan/framebuffer/Framebuffer$Builder",
+          "outerName": "net/vulkanmod/vulkan/framebuffer/Framebuffer",
+          "innerName": "Builder",
+          "access": 9
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "builder",
+          "descriptor": "(IIIZ)Lnet/vulkanmod/vulkan/framebuffer/Framebuffer$Builder;"
+        },
+        {
+          "access": 9,
+          "name": "builder",
+          "descriptor": "(Lnet/vulkanmod/vulkan/texture/VulkanImage;Lnet/vulkanmod/vulkan/texture/VulkanImage;)Lnet/vulkanmod/vulkan/framebuffer/Framebuffer$Builder;"
+        },
+        {
+          "access": 1,
+          "name": "cleanUp",
+          "descriptor": "(Z)V"
+        },
+        {
+          "access": 1,
+          "name": "getColorAttachment",
+          "descriptor": "()Lnet/vulkanmod/vulkan/texture/VulkanImage;"
+        },
+        {
+          "access": 1,
+          "name": "getDepthAttachment",
+          "descriptor": "()Lnet/vulkanmod/vulkan/texture/VulkanImage;"
+        },
+        {
+          "access": 1,
+          "name": "getHeight",
+          "descriptor": "()I"
+        },
+        {
+          "access": 1,
+          "name": "getWidth",
+          "descriptor": "()I"
+        },
+        {
+          "access": 1,
+          "name": "scissor",
+          "descriptor": "(Lorg/lwjgl/system/MemoryStack;)Lorg/lwjgl/vulkan/VkRect2D$Buffer;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/vulkan/framebuffer/Framebuffer$Builder",
+      "superName": "java/lang/Object",
+      "innerClasses": [
+        {
+          "name": "net/vulkanmod/vulkan/framebuffer/Framebuffer$Builder",
+          "outerName": "net/vulkanmod/vulkan/framebuffer/Framebuffer",
+          "innerName": "Builder",
+          "access": 9
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "build",
+          "descriptor": "()Lnet/vulkanmod/vulkan/framebuffer/Framebuffer;"
+        },
+        {
+          "access": 1,
+          "name": "setFormat",
+          "descriptor": "(I)Lnet/vulkanmod/vulkan/framebuffer/Framebuffer$Builder;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/vulkan/framebuffer/RenderPass",
+      "superName": "java/lang/Object",
+      "innerClasses": [
+        {
+          "name": "net/vulkanmod/vulkan/framebuffer/RenderPass$AttachmentInfo",
+          "outerName": "net/vulkanmod/vulkan/framebuffer/RenderPass",
+          "innerName": "AttachmentInfo",
+          "access": 9
+        },
+        {
+          "name": "net/vulkanmod/vulkan/framebuffer/RenderPass$Builder",
+          "outerName": "net/vulkanmod/vulkan/framebuffer/RenderPass",
+          "innerName": "Builder",
+          "access": 9
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "builder",
+          "descriptor": "(Lnet/vulkanmod/vulkan/framebuffer/Framebuffer;)Lnet/vulkanmod/vulkan/framebuffer/RenderPass$Builder;"
+        },
+        {
+          "access": 1,
+          "name": "cleanUp",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/vulkan/framebuffer/RenderPass$AttachmentInfo",
+      "superName": "java/lang/Object",
+      "innerClasses": [
+        {
+          "name": "net/vulkanmod/vulkan/framebuffer/RenderPass$AttachmentInfo",
+          "outerName": "net/vulkanmod/vulkan/framebuffer/RenderPass",
+          "innerName": "AttachmentInfo",
+          "access": 9
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "setFinalLayout",
+          "descriptor": "(I)Lnet/vulkanmod/vulkan/framebuffer/RenderPass$AttachmentInfo;"
+        },
+        {
+          "access": 1,
+          "name": "setOps",
+          "descriptor": "(II)Lnet/vulkanmod/vulkan/framebuffer/RenderPass$AttachmentInfo;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/vulkan/framebuffer/RenderPass$Builder",
+      "superName": "java/lang/Object",
+      "innerClasses": [
+        {
+          "name": "net/vulkanmod/vulkan/framebuffer/RenderPass$Builder",
+          "outerName": "net/vulkanmod/vulkan/framebuffer/RenderPass",
+          "innerName": "Builder",
+          "access": 9
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "build",
+          "descriptor": "()Lnet/vulkanmod/vulkan/framebuffer/RenderPass;"
+        },
+        {
+          "access": 1,
+          "name": "getColorAttachmentInfo",
+          "descriptor": "()Lnet/vulkanmod/vulkan/framebuffer/RenderPass$AttachmentInfo;"
+        },
+        {
+          "access": 1,
+          "name": "getDepthAttachmentInfo",
+          "descriptor": "()Lnet/vulkanmod/vulkan/framebuffer/RenderPass$AttachmentInfo;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/vulkan/framebuffer/SwapChain",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "getColorAttachment",
+          "descriptor": "()Lnet/vulkanmod/vulkan/texture/VulkanImage;"
+        },
+        {
+          "access": 1,
+          "name": "getHeight",
+          "descriptor": "()I"
+        },
+        {
+          "access": 1,
+          "name": "getWidth",
+          "descriptor": "()I"
+        },
+        {
+          "access": 1,
+          "name": "hasImages",
+          "descriptor": "()Z"
+        },
+        {
+          "access": 1,
+          "name": "isAcquired",
+          "descriptor": "()Z"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/vulkan/memory/buffer/Buffer",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 1537,
+      "name": "net/vulkanmod/vulkan/pass/MainPass",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1025,
+          "name": "bindAsTexture",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1025,
+          "name": "cleanUp",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1025,
+          "name": "end",
+          "descriptor": "(Lorg/lwjgl/vulkan/VkCommandBuffer;)V"
+        },
+        {
+          "access": 1025,
+          "name": "onResize",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1025,
+          "name": "rebindMainTarget",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/vulkan/queue/GraphicsQueue",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "queue",
+          "descriptor": "()Lorg/lwjgl/vulkan/VkQueue;"
+        },
+        {
+          "access": 1,
+          "name": "vkQueue",
+          "descriptor": "()Lorg/lwjgl/vulkan/VkQueue;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/vulkan/queue/Queue",
+      "superName": "java/lang/Object",
+      "innerClasses": [
+        {
+          "name": "net/vulkanmod/vulkan/queue/Queue$QueueFamilyIndices",
+          "outerName": "net/vulkanmod/vulkan/queue/Queue",
+          "innerName": "QueueFamilyIndices",
+          "access": 9
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "getQueueFamilies",
+          "descriptor": "()Lnet/vulkanmod/vulkan/queue/Queue$QueueFamilyIndices;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/vulkan/queue/Queue$QueueFamilyIndices",
+      "superName": "java/lang/Object",
+      "innerClasses": [
+        {
+          "name": "net/vulkanmod/vulkan/queue/Queue$QueueFamilyIndices",
+          "outerName": "net/vulkanmod/vulkan/queue/Queue",
+          "innerName": "QueueFamilyIndices",
+          "access": 9
+        }
+      ],
+      "fields": [
+        {
+          "access": 1,
+          "name": "graphicsFamily",
+          "descriptor": "I"
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/vulkan/texture/ImageUtil",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "copyImageToBuffer",
+          "descriptor": "(Lnet/vulkanmod/vulkan/texture/VulkanImage;Lnet/vulkanmod/vulkan/memory/buffer/Buffer;IIIIIJII)V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/vulkan/texture/VTextureSelector",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "bindTexture",
+          "descriptor": "(Lnet/vulkanmod/vulkan/texture/VulkanImage;)V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/vulkan/texture/VulkanImage",
+      "superName": "java/lang/Object",
+      "innerClasses": [
+        {
+          "name": "net/vulkanmod/vulkan/texture/VulkanImage$Builder",
+          "outerName": "net/vulkanmod/vulkan/texture/VulkanImage",
+          "innerName": "Builder",
+          "access": 9
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "getId",
+          "descriptor": "()J"
+        },
+        {
+          "access": 1,
+          "name": "readOnlyLayout",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "transitionImageLayout",
+          "descriptor": "(Lorg/lwjgl/system/MemoryStack;Lorg/lwjgl/vulkan/VkCommandBuffer;I)V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "net/vulkanmod/vulkan/texture/VulkanImage$Builder",
+      "superName": "java/lang/Object",
+      "innerClasses": [
+        {
+          "name": "net/vulkanmod/vulkan/texture/VulkanImage$Builder",
+          "outerName": "net/vulkanmod/vulkan/texture/VulkanImage",
+          "innerName": "Builder",
+          "access": 9
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "(II)V"
+        },
+        {
+          "access": 1,
+          "name": "createVulkanImage",
+          "descriptor": "()Lnet/vulkanmod/vulkan/texture/VulkanImage;"
+        },
+        {
+          "access": 1,
+          "name": "setFormat",
+          "descriptor": "(I)Lnet/vulkanmod/vulkan/texture/VulkanImage$Builder;"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "org/lwjgl/input/Keyboard",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "areRepeatEventsEnabled",
+          "descriptor": "()Z"
+        },
+        {
+          "access": 9,
+          "name": "enableRepeatEvents",
+          "descriptor": "(Z)V"
+        },
+        {
+          "access": 9,
+          "name": "getEventCharacter",
+          "descriptor": "()C"
+        },
+        {
+          "access": 9,
+          "name": "getEventKey",
+          "descriptor": "()I"
+        },
+        {
+          "access": 9,
+          "name": "getEventKeyState",
+          "descriptor": "()Z"
+        },
+        {
+          "access": 9,
+          "name": "getEventNanoseconds",
+          "descriptor": "()J"
+        },
+        {
+          "access": 9,
+          "name": "isKeyDown",
+          "descriptor": "(I)Z"
+        },
+        {
+          "access": 9,
+          "name": "isRepeatEvent",
+          "descriptor": "()Z"
+        },
+        {
+          "access": 9,
+          "name": "next",
+          "descriptor": "()Z"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "org/lwjgl/input/Mouse",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "getDX",
+          "descriptor": "()I"
+        },
+        {
+          "access": 9,
+          "name": "getDY",
+          "descriptor": "()I"
+        },
+        {
+          "access": 9,
+          "name": "getEventButton",
+          "descriptor": "()I"
+        },
+        {
+          "access": 9,
+          "name": "getEventButtonState",
+          "descriptor": "()Z"
+        },
+        {
+          "access": 9,
+          "name": "getEventDWheel",
+          "descriptor": "()I"
+        },
+        {
+          "access": 9,
+          "name": "getEventNanoseconds",
+          "descriptor": "()J"
+        },
+        {
+          "access": 9,
+          "name": "getX",
+          "descriptor": "()I"
+        },
+        {
+          "access": 9,
+          "name": "getY",
+          "descriptor": "()I"
+        },
+        {
+          "access": 9,
+          "name": "isButtonDown",
+          "descriptor": "(I)Z"
+        },
+        {
+          "access": 9,
+          "name": "isGrabbed",
+          "descriptor": "()Z"
+        },
+        {
+          "access": 9,
+          "name": "next",
+          "descriptor": "()Z"
+        },
+        {
+          "access": 9,
+          "name": "setCursorPosition",
+          "descriptor": "(II)V"
+        },
+        {
+          "access": 9,
+          "name": "setGrabbed",
+          "descriptor": "(Z)V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "org/lwjgl/opengl/Display",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "getDisplayMode",
+          "descriptor": "()Lorg/lwjgl/opengl/DisplayMode;"
+        },
+        {
+          "access": 9,
+          "name": "getHeight",
+          "descriptor": "()I"
+        },
+        {
+          "access": 9,
+          "name": "getWidth",
+          "descriptor": "()I"
+        },
+        {
+          "access": 9,
+          "name": "isActive",
+          "descriptor": "()Z"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "org/lwjgl/opengl/DisplayMode",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "org/lwjgl/util/vector/Matrix",
+      "superName": "java/lang/Object",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "org/lwjgl/util/vector/Matrix4f",
+      "superName": "java/lang/Object",
+      "fields": [
+        {
+          "access": 1,
+          "name": "m00",
+          "descriptor": "F"
+        },
+        {
+          "access": 1,
+          "name": "m01",
+          "descriptor": "F"
+        },
+        {
+          "access": 1,
+          "name": "m02",
+          "descriptor": "F"
+        },
+        {
+          "access": 1,
+          "name": "m03",
+          "descriptor": "F"
+        },
+        {
+          "access": 1,
+          "name": "m10",
+          "descriptor": "F"
+        },
+        {
+          "access": 1,
+          "name": "m11",
+          "descriptor": "F"
+        },
+        {
+          "access": 1,
+          "name": "m12",
+          "descriptor": "F"
+        },
+        {
+          "access": 1,
+          "name": "m13",
+          "descriptor": "F"
+        },
+        {
+          "access": 1,
+          "name": "m20",
+          "descriptor": "F"
+        },
+        {
+          "access": 1,
+          "name": "m21",
+          "descriptor": "F"
+        },
+        {
+          "access": 1,
+          "name": "m22",
+          "descriptor": "F"
+        },
+        {
+          "access": 1,
+          "name": "m23",
+          "descriptor": "F"
+        },
+        {
+          "access": 1,
+          "name": "m30",
+          "descriptor": "F"
+        },
+        {
+          "access": 1,
+          "name": "m31",
+          "descriptor": "F"
+        },
+        {
+          "access": 1,
+          "name": "m32",
+          "descriptor": "F"
+        },
+        {
+          "access": 1,
+          "name": "m33",
+          "descriptor": "F"
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "setIdentity",
+          "descriptor": "()Lorg/lwjgl/util/vector/Matrix;"
+        }
+      ]
+    }
+  ]
+}

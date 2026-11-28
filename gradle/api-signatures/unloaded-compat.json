@@ -1,0 +1,7303 @@
+{
+  "classes": [
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/aimassist/AimAssistMode1_13",
+      "superName": "com/doomsdayclient/module/combat/AimAssist",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/aimassist/AimAssistMode1_14",
+      "superName": "com/doomsdayclient/module/combat/AimAssist",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/aimassist/AimAssistMode1_17",
+      "superName": "com/doomsdayclient/module/combat/AimAssist",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/aimassist/AimAssistMode1_8",
+      "superName": "com/doomsdayclient/module/combat/AimAssist",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/aimassist/AimAssistMode1_8_9",
+      "superName": "com/doomsdayclient/module/combat/AimAssist",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/aimassist/AimAssistMode1_9",
+      "superName": "com/doomsdayclient/module/combat/AimAssist",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/aimassist/AimAssistModeAdapter1_13",
+      "superName": "com/doomsdayclient/module/combat/AimAssist",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/aimassist/AimAssistModeAdapter1_14",
+      "superName": "com/doomsdayclient/module/combat/AimAssist",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/aimassist/AimAssistModeAdapter1_17",
+      "superName": "com/doomsdayclient/module/combat/AimAssist",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/aimhelper/AimHelperMode1_13",
+      "superName": "com/doomsdayclient/module/combat/AimHelper",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/aimhelper/AimHelperMode1_14",
+      "superName": "com/doomsdayclient/module/combat/AimHelper",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/aimhelper/AimHelperMode1_17",
+      "superName": "com/doomsdayclient/module/combat/AimHelper",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/aimhelper/AimHelperMode1_8",
+      "superName": "com/doomsdayclient/module/combat/AimHelper",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/antikb/AntiKBMode1_13",
+      "superName": "com/doomsdayclient/module/combat/AntiKB",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/antikb/AntiKBMode1_14",
+      "superName": "com/doomsdayclient/module/combat/AntiKB",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/antikb/AntiKBMode1_17",
+      "superName": "com/doomsdayclient/module/combat/AntiKB",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/antikb/AntiKBMode1_8",
+      "superName": "com/doomsdayclient/module/combat/AntiKB",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/antimisclick/AntiMisclickMode1_13",
+      "superName": "com/doomsdayclient/module/combat/AntiMisclick",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/antimisclick/AntiMisclickMode1_14",
+      "superName": "com/doomsdayclient/module/combat/AntiMisclick",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/antimisclick/AntiMisclickMode1_17",
+      "superName": "com/doomsdayclient/module/combat/AntiMisclick",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/antimisclick/AntiMisclickMode1_8",
+      "superName": "com/doomsdayclient/module/combat/AntiMisclick",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autoarmor/AutoArmorMode1_13",
+      "superName": "com/doomsdayclient/module/combat/AutoArmor",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autoarmor/AutoArmorMode1_14",
+      "superName": "com/doomsdayclient/module/combat/AutoArmor",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autoarmor/AutoArmorMode1_17",
+      "superName": "com/doomsdayclient/module/combat/AutoArmor",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autoarmor/AutoArmorMode1_8",
+      "superName": "com/doomsdayclient/module/combat/AutoArmor",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autoclicker/AutoClickerMode1_13",
+      "superName": "com/doomsdayclient/module/combat/AutoClicker",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autoclicker/AutoClickerMode1_14",
+      "superName": "com/doomsdayclient/module/combat/AutoClicker",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autoclicker/AutoClickerMode1_17",
+      "superName": "com/doomsdayclient/module/combat/AutoClicker",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autoclicker/AutoClickerMode1_8_9",
+      "superName": "com/doomsdayclient/module/combat/AutoClicker",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autoclicker/AutoClickerMode1_9",
+      "superName": "com/doomsdayclient/module/combat/AutoClicker",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autocrystal/AutoCrystalMode1_13_1",
+      "superName": "com/doomsdayclient/module/combat/AutoCrystal",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autocrystal/AutoCrystalMode1_14",
+      "superName": "com/doomsdayclient/module/combat/AutoCrystal",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autocrystal/AutoCrystalMode1_17_1",
+      "superName": "com/doomsdayclient/module/combat/AutoCrystal",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autocrystal/AutoCrystalMode1_9",
+      "superName": "com/doomsdayclient/module/combat/AutoCrystal",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autodrain/AutoDrainMode1_13",
+      "superName": "com/doomsdayclient/module/combat/AutoDrain",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autodrain/AutoDrainMode1_14",
+      "superName": "com/doomsdayclient/module/combat/AutoDrain",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autodrain/AutoDrainMode1_17",
+      "superName": "com/doomsdayclient/module/combat/AutoDrain",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autodrain/AutoDrainMode1_8",
+      "superName": "com/doomsdayclient/module/combat/AutoDrain",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autoshoot/AutoShootMode1_13",
+      "superName": "com/doomsdayclient/module/combat/AutoShoot",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autoshoot/AutoShootMode1_14",
+      "superName": "com/doomsdayclient/module/combat/AutoShoot",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autoshoot/AutoShootMode1_17",
+      "superName": "com/doomsdayclient/module/combat/AutoShoot",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autoshoot/AutoShootMode1_8",
+      "superName": "com/doomsdayclient/module/combat/AutoShoot",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autototem/AutoTotemMode1_11",
+      "superName": "com/doomsdayclient/module/combat/AutoTotem",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autototem/AutoTotemMode1_13",
+      "superName": "com/doomsdayclient/module/combat/AutoTotem",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autototem/AutoTotemMode1_14",
+      "superName": "com/doomsdayclient/module/combat/AutoTotem",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/autototem/AutoTotemMode1_17",
+      "superName": "com/doomsdayclient/module/combat/AutoTotem",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/backtrack/BacktrackMode1_13",
+      "superName": "com/doomsdayclient/module/combat/Backtrack",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/backtrack/BacktrackMode1_14",
+      "superName": "com/doomsdayclient/module/combat/Backtrack",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/backtrack/BacktrackMode1_15",
+      "superName": "com/doomsdayclient/module/combat/Backtrack",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/backtrack/BacktrackMode1_16_2",
+      "superName": "com/doomsdayclient/module/combat/Backtrack",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/backtrack/BacktrackMode1_17",
+      "superName": "com/doomsdayclient/module/combat/Backtrack",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/backtrack/BacktrackMode1_18",
+      "superName": "com/doomsdayclient/module/combat/Backtrack",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/backtrack/BacktrackMode1_19",
+      "superName": "com/doomsdayclient/module/combat/Backtrack",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/backtrack/BacktrackMode1_21_2",
+      "superName": "com/doomsdayclient/module/combat/Backtrack",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/backtrack/BacktrackMode1_21_4",
+      "superName": "com/doomsdayclient/module/combat/Backtrack",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/backtrack/BacktrackMode1_21_5",
+      "superName": "com/doomsdayclient/module/combat/Backtrack",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/backtrack/BacktrackMode1_8_9",
+      "superName": "com/doomsdayclient/module/combat/Backtrack",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/backtrack/BacktrackMode1_9",
+      "superName": "com/doomsdayclient/module/combat/Backtrack",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/blinkreach/BlinkReachMode1_8_9",
+      "superName": "com/doomsdayclient/module/combat/BlinkReach",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/cobweb/CobwebMode1_13",
+      "superName": "com/doomsdayclient/module/combat/Cobweb",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/cobweb/CobwebMode1_14",
+      "superName": "com/doomsdayclient/module/combat/Cobweb",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/cobweb/CobwebMode1_17",
+      "superName": "com/doomsdayclient/module/combat/Cobweb",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/cobweb/CobwebMode1_8",
+      "superName": "com/doomsdayclient/module/combat/Cobweb",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/cobweb/CobwebMode1_8_9",
+      "superName": "com/doomsdayclient/module/combat/Cobweb",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/criticals/CriticalsMode1_14",
+      "superName": "com/doomsdayclient/module/combat/Criticals",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/criticals/CriticalsMode1_17",
+      "superName": "com/doomsdayclient/module/combat/Criticals",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/crystaloptimizer/CrystalOptimizerMode1_13",
+      "superName": "com/doomsdayclient/module/combat/CrystalOptimizer",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/crystaloptimizer/CrystalOptimizerMode1_14",
+      "superName": "com/doomsdayclient/module/combat/CrystalOptimizer",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/crystaloptimizer/CrystalOptimizerMode1_17_1",
+      "superName": "com/doomsdayclient/module/combat/CrystalOptimizer",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/crystaloptimizer/CrystalOptimizerMode1_9",
+      "superName": "com/doomsdayclient/module/combat/CrystalOptimizer",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/elytraswap/ElytraSwapMode1_13",
+      "superName": "com/doomsdayclient/module/combat/ElytraSwap",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/elytraswap/ElytraSwapMode1_14",
+      "superName": "com/doomsdayclient/module/combat/ElytraSwap",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/elytraswap/ElytraSwapMode1_17",
+      "superName": "com/doomsdayclient/module/combat/ElytraSwap",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/elytraswap/ElytraSwapMode1_9",
+      "superName": "com/doomsdayclient/module/combat/ElytraSwap",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/gappleregen/GappleRegenMode1_8_9",
+      "superName": "com/doomsdayclient/module/combat/GappleRegen",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/hitboxes/HitboxesMode1_13",
+      "superName": "com/doomsdayclient/module/combat/Hitboxes",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/hitboxes/HitboxesMode1_14",
+      "superName": "com/doomsdayclient/module/combat/Hitboxes",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/hitboxes/HitboxesMode1_17",
+      "superName": "com/doomsdayclient/module/combat/Hitboxes",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/hitboxes/HitboxesMode1_20",
+      "superName": "com/doomsdayclient/module/combat/Hitboxes",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/hitboxes/HitboxesMode1_8_9",
+      "superName": "com/doomsdayclient/module/combat/Hitboxes",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/hitboxes/HitboxesMode1_9",
+      "superName": "com/doomsdayclient/module/combat/Hitboxes",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/hitselect/HitSelectMode1_13",
+      "superName": "com/doomsdayclient/module/combat/HitSelect",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/hitselect/HitSelectMode1_14",
+      "superName": "com/doomsdayclient/module/combat/HitSelect",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/hitselect/HitSelectMode1_17",
+      "superName": "com/doomsdayclient/module/combat/HitSelect",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/hitselect/HitSelectMode1_8",
+      "superName": "com/doomsdayclient/module/combat/HitSelect",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/jumpreset/JumpResetMode1_13",
+      "superName": "com/doomsdayclient/module/combat/JumpReset",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/jumpreset/JumpResetMode1_14",
+      "superName": "com/doomsdayclient/module/combat/JumpReset",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/jumpreset/JumpResetMode1_15",
+      "superName": "com/doomsdayclient/module/combat/JumpReset",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/jumpreset/JumpResetMode1_17",
+      "superName": "com/doomsdayclient/module/combat/JumpReset",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/jumpreset/JumpResetMode1_8",
+      "superName": "com/doomsdayclient/module/combat/JumpReset",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/lagtap/LagTapMode1_14",
+      "superName": "com/doomsdayclient/module/combat/LagTap",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/lagtap/LagTapMode1_17",
+      "superName": "com/doomsdayclient/module/combat/LagTap",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/lagtap/LagTapMode1_8",
+      "superName": "com/doomsdayclient/module/combat/LagTap",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/macedamage/MaceDamageMode1_20_5",
+      "superName": "com/doomsdayclient/module/combat/MaceDamage",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/maceswap/MaceSwapMode1_20_5",
+      "superName": "com/doomsdayclient/module/combat/MaceSwap",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/misplace/MisplaceMode1_13",
+      "superName": "com/doomsdayclient/module/combat/Misplace",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/misplace/MisplaceMode1_14",
+      "superName": "com/doomsdayclient/module/combat/Misplace",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/misplace/MisplaceMode1_15",
+      "superName": "com/doomsdayclient/module/combat/Misplace",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/misplace/MisplaceMode1_16_2",
+      "superName": "com/doomsdayclient/module/combat/Misplace",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/misplace/MisplaceMode1_17",
+      "superName": "com/doomsdayclient/module/combat/Misplace",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/misplace/MisplaceMode1_18",
+      "superName": "com/doomsdayclient/module/combat/Misplace",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/misplace/MisplaceMode1_19",
+      "superName": "com/doomsdayclient/module/combat/Misplace",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/misplace/MisplaceMode1_21_2",
+      "superName": "com/doomsdayclient/module/combat/Misplace",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/misplace/MisplaceMode1_21_4",
+      "superName": "com/doomsdayclient/module/combat/Misplace",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/misplace/MisplaceMode1_21_5",
+      "superName": "com/doomsdayclient/module/combat/Misplace",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/misplace/MisplaceMode1_8_9",
+      "superName": "com/doomsdayclient/module/combat/Misplace",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/misplace/MisplaceMode1_9",
+      "superName": "com/doomsdayclient/module/combat/Misplace",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/nohitdelay/NoHitDelayMode1_13",
+      "superName": "com/doomsdayclient/module/combat/NoHitDelay",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/nohitdelay/NoHitDelayMode1_14",
+      "superName": "com/doomsdayclient/module/combat/NoHitDelay",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/nohitdelay/NoHitDelayMode1_17",
+      "superName": "com/doomsdayclient/module/combat/NoHitDelay",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/nohitdelay/NoHitDelayMode1_8",
+      "superName": "com/doomsdayclient/module/combat/NoHitDelay",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/projectileaimbot/ProjectileAimbotMode1_13",
+      "superName": "com/doomsdayclient/module/combat/ProjectileAimbot",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/projectileaimbot/ProjectileAimbotMode1_14",
+      "superName": "com/doomsdayclient/module/combat/ProjectileAimbot",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/projectileaimbot/ProjectileAimbotMode1_17",
+      "superName": "com/doomsdayclient/module/combat/ProjectileAimbot",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/projectileaimbot/ProjectileAimbotMode1_21",
+      "superName": "com/doomsdayclient/module/combat/ProjectileAimbot",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/projectileaimbot/ProjectileAimbotMode1_8",
+      "superName": "com/doomsdayclient/module/combat/ProjectileAimbot",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/reach/ReachMode1_13",
+      "superName": "com/doomsdayclient/module/combat/Reach",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/reach/ReachMode1_14",
+      "superName": "com/doomsdayclient/module/combat/Reach",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/reach/ReachMode1_17",
+      "superName": "com/doomsdayclient/module/combat/Reach",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/reach/ReachMode1_8_9",
+      "superName": "com/doomsdayclient/module/combat/Reach",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/reach/ReachMode1_9",
+      "superName": "com/doomsdayclient/module/combat/Reach",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/refill/RefillMode1_13",
+      "superName": "com/doomsdayclient/module/combat/Refill",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/refill/RefillMode1_14",
+      "superName": "com/doomsdayclient/module/combat/Refill",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/refill/RefillMode1_17",
+      "superName": "com/doomsdayclient/module/combat/Refill",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/refill/RefillMode1_8",
+      "superName": "com/doomsdayclient/module/combat/Refill",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/shieldbreaker/ShieldBreakerMode1_13",
+      "superName": "com/doomsdayclient/module/combat/ShieldBreaker",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/shieldbreaker/ShieldBreakerMode1_14",
+      "superName": "com/doomsdayclient/module/combat/ShieldBreaker",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/shieldbreaker/ShieldBreakerMode1_17",
+      "superName": "com/doomsdayclient/module/combat/ShieldBreaker",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/shieldbreaker/ShieldBreakerMode1_9",
+      "superName": "com/doomsdayclient/module/combat/ShieldBreaker",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/silentaim/SilentAimMode1_13",
+      "superName": "com/doomsdayclient/module/combat/SilentAim",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/silentaim/SilentAimMode1_14",
+      "superName": "com/doomsdayclient/module/combat/SilentAim",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/silentaim/SilentAimMode1_17",
+      "superName": "com/doomsdayclient/module/combat/SilentAim",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/silentaim/SilentAimMode1_8",
+      "superName": "com/doomsdayclient/module/combat/SilentAim",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/targetpearl/TargetPearlMode1_13",
+      "superName": "com/doomsdayclient/module/combat/TargetPearl",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/targetpearl/TargetPearlMode1_14",
+      "superName": "com/doomsdayclient/module/combat/TargetPearl",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/targetpearl/TargetPearlMode1_17",
+      "superName": "com/doomsdayclient/module/combat/TargetPearl",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/targetpearl/TargetPearlMode1_21",
+      "superName": "com/doomsdayclient/module/combat/TargetPearl",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/targetpearl/TargetPearlMode1_8_9",
+      "superName": "com/doomsdayclient/module/combat/TargetPearl",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/targetpearl/TargetPearlMode1_9",
+      "superName": "com/doomsdayclient/module/combat/TargetPearl",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/teams/TeamsMode1_13",
+      "superName": "com/doomsdayclient/module/combat/Teams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/teams/TeamsMode1_14",
+      "superName": "com/doomsdayclient/module/combat/Teams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/teams/TeamsMode1_15",
+      "superName": "com/doomsdayclient/module/combat/Teams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/teams/TeamsMode1_16",
+      "superName": "com/doomsdayclient/module/combat/Teams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/teams/TeamsMode1_17",
+      "superName": "com/doomsdayclient/module/combat/Teams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/teams/TeamsMode1_8_9",
+      "superName": "com/doomsdayclient/module/combat/Teams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/teams/TeamsMode1_9",
+      "superName": "com/doomsdayclient/module/combat/Teams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/triggerbot/TriggerBotMode1_13",
+      "superName": "com/doomsdayclient/module/combat/TriggerBot",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/triggerbot/TriggerBotMode1_14",
+      "superName": "com/doomsdayclient/module/combat/TriggerBot",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/triggerbot/TriggerBotMode1_17",
+      "superName": "com/doomsdayclient/module/combat/TriggerBot",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/triggerbot/TriggerBotMode1_8_9",
+      "superName": "com/doomsdayclient/module/combat/TriggerBot",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/triggerbot/TriggerBotMode1_9",
+      "superName": "com/doomsdayclient/module/combat/TriggerBot",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/velocity/VelocityMode1_13",
+      "superName": "com/doomsdayclient/module/combat/Velocity",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/velocity/VelocityMode1_14",
+      "superName": "com/doomsdayclient/module/combat/Velocity",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/velocity/VelocityMode1_17",
+      "superName": "com/doomsdayclient/module/combat/Velocity",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/velocity/VelocityMode1_21_2",
+      "superName": "com/doomsdayclient/module/combat/Velocity",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/velocity/VelocityMode1_8",
+      "superName": "com/doomsdayclient/module/combat/Velocity",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/wtap/WTapMode1_13",
+      "superName": "com/doomsdayclient/module/combat/WTap",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/wtap/WTapMode1_14",
+      "superName": "com/doomsdayclient/module/combat/WTap",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/wtap/WTapMode1_17",
+      "superName": "com/doomsdayclient/module/combat/WTap",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/combat/wtap/WTapMode1_8",
+      "superName": "com/doomsdayclient/module/combat/WTap",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/airecorder/AIRecorderMode1_17",
+      "superName": "com/doomsdayclient/module/misc/AIRecorder",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "access$0",
+          "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;FF)Z"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/antikick/AntiKickMode1_8",
+      "superName": "com/doomsdayclient/module/misc/AntiKick",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/autoleave/AutoLeaveMode1_13",
+      "superName": "com/doomsdayclient/module/misc/AutoLeave",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/autoleave/AutoLeaveMode1_14",
+      "superName": "com/doomsdayclient/module/misc/AutoLeave",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/autoleave/AutoLeaveMode1_17",
+      "superName": "com/doomsdayclient/module/misc/AutoLeave",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/autoleave/AutoLeaveMode1_8",
+      "superName": "com/doomsdayclient/module/misc/AutoLeave",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/cooldownsync/CooldownSyncMode1_13",
+      "superName": "com/doomsdayclient/module/misc/CooldownSync",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/cooldownsync/CooldownSyncMode1_14",
+      "superName": "com/doomsdayclient/module/misc/CooldownSync",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/cooldownsync/CooldownSyncMode1_15",
+      "superName": "com/doomsdayclient/module/misc/CooldownSync",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/cooldownsync/CooldownSyncMode1_16",
+      "superName": "com/doomsdayclient/module/misc/CooldownSync",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/cooldownsync/CooldownSyncMode1_17",
+      "superName": "com/doomsdayclient/module/misc/CooldownSync",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/cooldownsync/CooldownSyncMode1_9",
+      "superName": "com/doomsdayclient/module/misc/CooldownSync",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/itemscroller/ItemScrollerMode1_13",
+      "superName": "com/doomsdayclient/module/misc/ItemScroller",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/itemscroller/ItemScrollerMode1_14",
+      "superName": "com/doomsdayclient/module/misc/ItemScroller",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/itemscroller/ItemScrollerMode1_17",
+      "superName": "com/doomsdayclient/module/misc/ItemScroller",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/itemscroller/ItemScrollerMode1_8_9",
+      "superName": "com/doomsdayclient/module/misc/ItemScroller",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/itemscroller/ItemScrollerMode1_9",
+      "superName": "com/doomsdayclient/module/misc/ItemScroller",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/keybindpearl/KeybindPearlMode1_13",
+      "superName": "com/doomsdayclient/module/misc/KeybindPearl",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/keybindpearl/KeybindPearlMode1_14",
+      "superName": "com/doomsdayclient/module/misc/KeybindPearl",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/keybindpearl/KeybindPearlMode1_17",
+      "superName": "com/doomsdayclient/module/misc/KeybindPearl",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/keybindpearl/KeybindPearlMode1_8",
+      "superName": "com/doomsdayclient/module/misc/KeybindPearl",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/legitcrosshair/LegitCrosshairMode1_13",
+      "superName": "com/doomsdayclient/module/misc/LegitCrosshair",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/legitcrosshair/LegitCrosshairMode1_14",
+      "superName": "com/doomsdayclient/module/misc/LegitCrosshair",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/legitcrosshair/LegitCrosshairMode1_17",
+      "superName": "com/doomsdayclient/module/misc/LegitCrosshair",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/legitcrosshair/LegitCrosshairMode1_9",
+      "superName": "com/doomsdayclient/module/misc/LegitCrosshair",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/nnaim/NNAimMode1_17",
+      "superName": "com/doomsdayclient/module/misc/NNAim",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "access$0",
+          "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;FF)Z"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/nochangehotbar/NoChangeHotbarMode1_13",
+      "superName": "com/doomsdayclient/module/misc/NoChangeHotbar",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/nochangehotbar/NoChangeHotbarMode1_14",
+      "superName": "com/doomsdayclient/module/misc/NoChangeHotbar",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/nochangehotbar/NoChangeHotbarMode1_17",
+      "superName": "com/doomsdayclient/module/misc/NoChangeHotbar",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/nochangehotbar/NoChangeHotbarMode1_8",
+      "superName": "com/doomsdayclient/module/misc/NoChangeHotbar",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/nofrienddamage/NoFriendDamageMode1_13",
+      "superName": "com/doomsdayclient/module/misc/NoFriendDamage",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/nofrienddamage/NoFriendDamageMode1_14",
+      "superName": "com/doomsdayclient/module/misc/NoFriendDamage",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/nofrienddamage/NoFriendDamageMode1_17",
+      "superName": "com/doomsdayclient/module/misc/NoFriendDamage",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/nofrienddamage/NoFriendDamageMode1_8",
+      "superName": "com/doomsdayclient/module/misc/NoFriendDamage",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/pingspoof/PingSpoofMode1_13",
+      "superName": "com/doomsdayclient/module/misc/PingSpoof",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/pingspoof/PingSpoofMode1_14",
+      "superName": "com/doomsdayclient/module/misc/PingSpoof",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/pingspoof/PingSpoofMode1_17",
+      "superName": "com/doomsdayclient/module/misc/PingSpoof",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/pingspoof/PingSpoofMode1_8",
+      "superName": "com/doomsdayclient/module/misc/PingSpoof",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/portalfix/PortalFixMode1_13",
+      "superName": "com/doomsdayclient/module/misc/PortalFix",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/portalfix/PortalFixMode1_14",
+      "superName": "com/doomsdayclient/module/misc/PortalFix",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/portalfix/PortalFixMode1_17",
+      "superName": "com/doomsdayclient/module/misc/PortalFix",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/portalfix/PortalFixMode1_8_9",
+      "superName": "com/doomsdayclient/module/misc/PortalFix",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/portalfix/PortalFixMode1_9",
+      "superName": "com/doomsdayclient/module/misc/PortalFix",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/staticfov/StaticFOVMode26_1",
+      "superName": "com/doomsdayclient/module/misc/StaticFOV",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/misc/staticfov/StaticFOVModeAdapter26_1",
+      "superName": "com/doomsdayclient/module/misc/StaticFOV",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/boost/BoostMode1_13",
+      "superName": "com/doomsdayclient/module/movement/Boost",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/boost/BoostMode1_14",
+      "superName": "com/doomsdayclient/module/movement/Boost",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/boost/BoostMode1_17",
+      "superName": "com/doomsdayclient/module/movement/Boost",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/boost/BoostMode1_8",
+      "superName": "com/doomsdayclient/module/movement/Boost",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/entitycontrol/EntityControlMode",
+      "superName": "com/doomsdayclient/module/movement/EntityControl",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/fastfall/FastFallMode1_13",
+      "superName": "com/doomsdayclient/module/movement/FastFall",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/fastfall/FastFallMode1_14",
+      "superName": "com/doomsdayclient/module/movement/FastFall",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/fastfall/FastFallMode1_17",
+      "superName": "com/doomsdayclient/module/movement/FastFall",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/fastfall/FastFallMode1_8",
+      "superName": "com/doomsdayclient/module/movement/FastFall",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/faststop/FastStopMode1_13",
+      "superName": "com/doomsdayclient/module/movement/FastStop",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/faststop/FastStopMode1_14",
+      "superName": "com/doomsdayclient/module/movement/FastStop",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/faststop/FastStopMode1_17",
+      "superName": "com/doomsdayclient/module/movement/FastStop",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/faststop/FastStopMode1_8",
+      "superName": "com/doomsdayclient/module/movement/FastStop",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/fly/FlyMode1_13",
+      "superName": "com/doomsdayclient/module/movement/Fly",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/fly/FlyMode1_14",
+      "superName": "com/doomsdayclient/module/movement/Fly",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/fly/FlyMode1_17",
+      "superName": "com/doomsdayclient/module/movement/Fly",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/fly/FlyMode1_8",
+      "superName": "com/doomsdayclient/module/movement/Fly",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/inventorymove/InventoryMoveMode1_13",
+      "superName": "com/doomsdayclient/module/movement/InventoryMove",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/inventorymove/InventoryMoveMode1_14",
+      "superName": "com/doomsdayclient/module/movement/InventoryMove",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/inventorymove/InventoryMoveMode1_17",
+      "superName": "com/doomsdayclient/module/movement/InventoryMove",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/inventorymove/InventoryMoveMode1_8_9",
+      "superName": "com/doomsdayclient/module/movement/InventoryMove",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/inventorymove/InventoryMoveMode1_9",
+      "superName": "com/doomsdayclient/module/movement/InventoryMove",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/moveclickbypass/MoveClickBypassMode1_13",
+      "superName": "com/doomsdayclient/module/movement/MoveClickBypass",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/moveclickbypass/MoveClickBypassMode1_14",
+      "superName": "com/doomsdayclient/module/movement/MoveClickBypass",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/moveclickbypass/MoveClickBypassMode1_17",
+      "superName": "com/doomsdayclient/module/movement/MoveClickBypass",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/moveclickbypass/MoveClickBypassMode1_8",
+      "superName": "com/doomsdayclient/module/movement/MoveClickBypass",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/nofall/NoFallMode1_13",
+      "superName": "com/doomsdayclient/module/movement/NoFall",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/nofall/NoFallMode1_14",
+      "superName": "com/doomsdayclient/module/movement/NoFall",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/nofall/NoFallMode1_17",
+      "superName": "com/doomsdayclient/module/movement/NoFall",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/nofall/NoFallMode1_8",
+      "superName": "com/doomsdayclient/module/movement/NoFall",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/nojumpdelay/NoJumpDelayMode1_13",
+      "superName": "com/doomsdayclient/module/movement/NoJumpDelay",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/nojumpdelay/NoJumpDelayMode1_14",
+      "superName": "com/doomsdayclient/module/movement/NoJumpDelay",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/nojumpdelay/NoJumpDelayMode1_15",
+      "superName": "com/doomsdayclient/module/movement/NoJumpDelay",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/nojumpdelay/NoJumpDelayMode1_17",
+      "superName": "com/doomsdayclient/module/movement/NoJumpDelay",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/nojumpdelay/NoJumpDelayMode1_8",
+      "superName": "com/doomsdayclient/module/movement/NoJumpDelay",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/nopush/NoPushMode1_13",
+      "superName": "com/doomsdayclient/module/movement/NoPush",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/nopush/NoPushMode1_14",
+      "superName": "com/doomsdayclient/module/movement/NoPush",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/nopush/NoPushMode1_15",
+      "superName": "com/doomsdayclient/module/movement/NoPush",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/nopush/NoPushMode1_16",
+      "superName": "com/doomsdayclient/module/movement/NoPush",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/nopush/NoPushMode1_17",
+      "superName": "com/doomsdayclient/module/movement/NoPush",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/nopush/NoPushMode1_18",
+      "superName": "com/doomsdayclient/module/movement/NoPush",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/nopush/NoPushMode1_18_2",
+      "superName": "com/doomsdayclient/module/movement/NoPush",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/nopush/NoPushMode1_8",
+      "superName": "com/doomsdayclient/module/movement/NoPush",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/noslowdown/NoSlowDownMode1_13",
+      "superName": "com/doomsdayclient/module/movement/NoSlowDown",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/noslowdown/NoSlowDownMode1_14",
+      "superName": "com/doomsdayclient/module/movement/NoSlowDown",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/noslowdown/NoSlowDownMode1_15",
+      "superName": "com/doomsdayclient/module/movement/NoSlowDown",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/noslowdown/NoSlowDownMode1_17",
+      "superName": "com/doomsdayclient/module/movement/NoSlowDown",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/noslowdown/NoSlowDownMode1_8_9",
+      "superName": "com/doomsdayclient/module/movement/NoSlowDown",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/noslowdown/NoSlowDownMode1_9",
+      "superName": "com/doomsdayclient/module/movement/NoSlowDown",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/safewalk/SafeWalkMode1_13_1",
+      "superName": "com/doomsdayclient/module/movement/SafeWalk",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/safewalk/SafeWalkMode1_14",
+      "superName": "com/doomsdayclient/module/movement/SafeWalk",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/safewalk/SafeWalkMode1_17",
+      "superName": "com/doomsdayclient/module/movement/SafeWalk",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/safewalk/SafeWalkMode1_8",
+      "superName": "com/doomsdayclient/module/movement/SafeWalk",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/speed/SpeedMode1_8",
+      "superName": "com/doomsdayclient/module/movement/Speed",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/spider/SpiderMode1_13",
+      "superName": "com/doomsdayclient/module/movement/Spider",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/spider/SpiderMode1_14",
+      "superName": "com/doomsdayclient/module/movement/Spider",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/spider/SpiderMode1_17",
+      "superName": "com/doomsdayclient/module/movement/Spider",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/spider/SpiderMode1_8",
+      "superName": "com/doomsdayclient/module/movement/Spider",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/sprint/SprintMode1_13",
+      "superName": "com/doomsdayclient/module/movement/Sprint",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/sprint/SprintMode1_14",
+      "superName": "com/doomsdayclient/module/movement/Sprint",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/sprint/SprintMode1_17",
+      "superName": "com/doomsdayclient/module/movement/Sprint",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/sprint/SprintMode1_8_9",
+      "superName": "com/doomsdayclient/module/movement/Sprint",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/sprint/SprintMode1_9",
+      "superName": "com/doomsdayclient/module/movement/Sprint",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/stairsspeed/StairsSpeedMode1_13",
+      "superName": "com/doomsdayclient/module/movement/StairsSpeed",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/stairsspeed/StairsSpeedMode1_14",
+      "superName": "com/doomsdayclient/module/movement/StairsSpeed",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/stairsspeed/StairsSpeedMode1_17",
+      "superName": "com/doomsdayclient/module/movement/StairsSpeed",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/stairsspeed/StairsSpeedMode1_8",
+      "superName": "com/doomsdayclient/module/movement/StairsSpeed",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/step/StepMode1_13",
+      "superName": "com/doomsdayclient/module/movement/Step",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/step/StepMode1_14",
+      "superName": "com/doomsdayclient/module/movement/Step",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/step/StepMode1_17",
+      "superName": "com/doomsdayclient/module/movement/Step",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/step/StepMode1_8",
+      "superName": "com/doomsdayclient/module/movement/Step",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/strafe/StrafeMode1_13",
+      "superName": "com/doomsdayclient/module/movement/Strafe",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/strafe/StrafeMode1_14",
+      "superName": "com/doomsdayclient/module/movement/Strafe",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/strafe/StrafeMode1_17",
+      "superName": "com/doomsdayclient/module/movement/Strafe",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/strafe/StrafeMode1_8_9",
+      "superName": "com/doomsdayclient/module/movement/Strafe",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/strafe/StrafeMode1_9",
+      "superName": "com/doomsdayclient/module/movement/Strafe",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/waterwalk/WaterWalkMode1_13",
+      "superName": "com/doomsdayclient/module/movement/WaterWalk",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/waterwalk/WaterWalkMode1_14",
+      "superName": "com/doomsdayclient/module/movement/WaterWalk",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/waterwalk/WaterWalkMode1_17",
+      "superName": "com/doomsdayclient/module/movement/WaterWalk",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/movement/waterwalk/WaterWalkMode1_8",
+      "superName": "com/doomsdayclient/module/movement/WaterWalk",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/antihunger/AntiHungerMode1_13",
+      "superName": "com/doomsdayclient/module/player/AntiHunger",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/antihunger/AntiHungerMode1_14",
+      "superName": "com/doomsdayclient/module/player/AntiHunger",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/antihunger/AntiHungerMode1_17",
+      "superName": "com/doomsdayclient/module/player/AntiHunger",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/antihunger/AntiHungerMode1_8",
+      "superName": "com/doomsdayclient/module/player/AntiHunger",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/autofish/AutoFishMode1_13",
+      "superName": "com/doomsdayclient/module/player/AutoFish",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/autofish/AutoFishMode1_16",
+      "superName": "com/doomsdayclient/module/player/AutoFish",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/autofish/AutoFishMode1_17",
+      "superName": "com/doomsdayclient/module/player/AutoFish",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/autofish/AutoFishMode1_8_9",
+      "superName": "com/doomsdayclient/module/player/AutoFish",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/autofish/AutoFishMode1_9",
+      "superName": "com/doomsdayclient/module/player/AutoFish",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/autorespawn/AutoRespawnMode1_13",
+      "superName": "com/doomsdayclient/module/player/AutoRespawn",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/autorespawn/AutoRespawnMode1_14",
+      "superName": "com/doomsdayclient/module/player/AutoRespawn",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/autorespawn/AutoRespawnMode1_17",
+      "superName": "com/doomsdayclient/module/player/AutoRespawn",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/autorespawn/AutoRespawnMode1_8",
+      "superName": "com/doomsdayclient/module/player/AutoRespawn",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/autotool/AutoToolMode1_13",
+      "superName": "com/doomsdayclient/module/player/AutoTool",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/autotool/AutoToolMode1_14",
+      "superName": "com/doomsdayclient/module/player/AutoTool",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/autotool/AutoToolMode1_17",
+      "superName": "com/doomsdayclient/module/player/AutoTool",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/autotool/AutoToolMode1_8_9",
+      "superName": "com/doomsdayclient/module/player/AutoTool",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/autotool/AutoToolMode1_9",
+      "superName": "com/doomsdayclient/module/player/AutoTool",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/blink/BlinkMode1_13",
+      "superName": "com/doomsdayclient/module/player/Blink",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/blink/BlinkMode1_14",
+      "superName": "com/doomsdayclient/module/player/Blink",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/blink/BlinkMode1_17",
+      "superName": "com/doomsdayclient/module/player/Blink",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/blink/BlinkMode1_8",
+      "superName": "com/doomsdayclient/module/player/Blink",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/cheststealer/ChestStealerMode1_13",
+      "superName": "com/doomsdayclient/module/player/ChestStealer",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "createInt",
+          "descriptor": "(Lcom/doomsdayclient/module/player/cheststealer/ChestStealerMode1_13;Ljava/lang/Object;Ljava/lang/Object;)I"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/cheststealer/ChestStealerMode1_14",
+      "superName": "com/doomsdayclient/module/player/ChestStealer",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "createInt",
+          "descriptor": "(Lcom/doomsdayclient/module/player/cheststealer/ChestStealerMode1_14;Ljava/lang/Object;Ljava/lang/Object;)I"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/cheststealer/ChestStealerMode1_17",
+      "superName": "com/doomsdayclient/module/player/ChestStealer",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "createInt",
+          "descriptor": "(Lcom/doomsdayclient/module/player/cheststealer/ChestStealerMode1_17;Ljava/lang/Object;Ljava/lang/Object;)I"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/cheststealer/ChestStealerMode1_8",
+      "superName": "com/doomsdayclient/module/player/ChestStealer",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "createInt",
+          "descriptor": "(Lcom/doomsdayclient/module/player/cheststealer/ChestStealerMode1_8;Ljava/lang/Object;Ljava/lang/Object;)I"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/fakelag/FakeLagMode1_13",
+      "superName": "com/doomsdayclient/module/player/FakeLag",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/fakelag/FakeLagMode1_14",
+      "superName": "com/doomsdayclient/module/player/FakeLag",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/fakelag/FakeLagMode1_17",
+      "superName": "com/doomsdayclient/module/player/FakeLag",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/fakelag/FakeLagMode1_8_9",
+      "superName": "com/doomsdayclient/module/player/FakeLag",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/fakelag/FakeLagMode1_9",
+      "superName": "com/doomsdayclient/module/player/FakeLag",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/freecam/FreecamMode1_13",
+      "superName": "com/doomsdayclient/module/player/Freecam",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/freecam/FreecamMode1_14",
+      "superName": "com/doomsdayclient/module/player/Freecam",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/freecam/FreecamMode1_17",
+      "superName": "com/doomsdayclient/module/player/Freecam",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/freecam/FreecamMode1_19_3",
+      "superName": "com/doomsdayclient/module/player/Freecam",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/freecam/FreecamMode1_21_2",
+      "superName": "com/doomsdayclient/module/player/Freecam",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/freecam/FreecamMode1_8",
+      "superName": "com/doomsdayclient/module/player/Freecam",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/freelook/FreeLookMode1_13",
+      "superName": "com/doomsdayclient/module/player/FreeLook",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/freelook/FreeLookMode1_14",
+      "superName": "com/doomsdayclient/module/player/FreeLook",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/freelook/FreeLookMode1_17",
+      "superName": "com/doomsdayclient/module/player/FreeLook",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/freelook/FreeLookMode1_8_9",
+      "superName": "com/doomsdayclient/module/player/FreeLook",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/freelook/FreeLookMode1_9",
+      "superName": "com/doomsdayclient/module/player/FreeLook",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/ghosthand/GhostHandMode1_13",
+      "superName": "com/doomsdayclient/module/player/GhostHand",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/ghosthand/GhostHandMode1_14",
+      "superName": "com/doomsdayclient/module/player/GhostHand",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/ghosthand/GhostHandMode1_17",
+      "superName": "com/doomsdayclient/module/player/GhostHand",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/ghosthand/GhostHandMode1_8",
+      "superName": "com/doomsdayclient/module/player/GhostHand",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/noentityinteract/NoEntityInteractMode1_13",
+      "superName": "com/doomsdayclient/module/player/NoEntityInteract",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/noentityinteract/NoEntityInteractMode1_14",
+      "superName": "com/doomsdayclient/module/player/NoEntityInteract",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/noentityinteract/NoEntityInteractMode1_17",
+      "superName": "com/doomsdayclient/module/player/NoEntityInteract",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/noentityinteract/NoEntityInteractMode1_8",
+      "superName": "com/doomsdayclient/module/player/NoEntityInteract",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/noentityinteract/NoEntityInteractMode1_8_9",
+      "superName": "com/doomsdayclient/module/player/NoEntityInteract",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/norotate/NoRotateMode1_13",
+      "superName": "com/doomsdayclient/module/player/NoRotate",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/norotate/NoRotateMode1_14",
+      "superName": "com/doomsdayclient/module/player/NoRotate",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/norotate/NoRotateMode1_17",
+      "superName": "com/doomsdayclient/module/player/NoRotate",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/norotate/NoRotateMode1_21_2",
+      "superName": "com/doomsdayclient/module/player/NoRotate",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/norotate/NoRotateMode1_8",
+      "superName": "com/doomsdayclient/module/player/NoRotate",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/noswing/NoSwingMode1_13",
+      "superName": "com/doomsdayclient/module/player/NoSwing",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/noswing/NoSwingMode1_14",
+      "superName": "com/doomsdayclient/module/player/NoSwing",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/noswing/NoSwingMode1_17",
+      "superName": "com/doomsdayclient/module/player/NoSwing",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/noswing/NoSwingMode1_8",
+      "superName": "com/doomsdayclient/module/player/NoSwing",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/scaffold/ScaffoldMode1_13_1",
+      "superName": "com/doomsdayclient/module/player/Scaffold",
+      "fields": [
+        {
+          "access": 9,
+          "name": "count",
+          "descriptor": "I"
+        },
+        {
+          "access": 9,
+          "name": "index",
+          "descriptor": "I"
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "createDoubleArray",
+          "descriptor": "(Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;Lnet/minecraft/obf/MC_CLASSCA;Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;FLcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;)[D"
+        },
+        {
+          "access": 1,
+          "name": "matchesInt",
+          "descriptor": "(III)Z"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/scaffold/ScaffoldMode1_14",
+      "superName": "com/doomsdayclient/module/player/Scaffold",
+      "fields": [
+        {
+          "access": 9,
+          "name": "count",
+          "descriptor": "I"
+        },
+        {
+          "access": 9,
+          "name": "index",
+          "descriptor": "I"
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "createDoubleArray",
+          "descriptor": "(Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;Lnet/minecraft/obf/MC_CLASSJA;Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;FLcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;)[D"
+        },
+        {
+          "access": 1,
+          "name": "matchesInt",
+          "descriptor": "(III)Z"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/scaffold/ScaffoldMode1_17",
+      "superName": "com/doomsdayclient/module/player/Scaffold",
+      "fields": [
+        {
+          "access": 9,
+          "name": "count",
+          "descriptor": "I"
+        },
+        {
+          "access": 9,
+          "name": "index",
+          "descriptor": "I"
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "createDoubleArray",
+          "descriptor": "(Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;Lnet/minecraft/obf/MC_CLASSoB;Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;FLcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;)[D"
+        },
+        {
+          "access": 1,
+          "name": "matchesInt",
+          "descriptor": "(III)Z"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/scaffold/ScaffoldMode1_8",
+      "superName": "com/doomsdayclient/module/player/Scaffold",
+      "fields": [
+        {
+          "access": 9,
+          "name": "count",
+          "descriptor": "I"
+        },
+        {
+          "access": 9,
+          "name": "index",
+          "descriptor": "I"
+        },
+        {
+          "access": 9,
+          "name": "size",
+          "descriptor": "I"
+        }
+      ],
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "createDoubleArray",
+          "descriptor": "(Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;Lnet/minecraft/obf/MC_CLASSHA;Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;FLcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;)[D"
+        },
+        {
+          "access": 1,
+          "name": "matchesInt",
+          "descriptor": "(III)Z"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/sneak/SneakMode1_13",
+      "superName": "com/doomsdayclient/module/player/Sneak",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/sneak/SneakMode1_14",
+      "superName": "com/doomsdayclient/module/player/Sneak",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/sneak/SneakMode1_17",
+      "superName": "com/doomsdayclient/module/player/Sneak",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/sneak/SneakMode1_8",
+      "superName": "com/doomsdayclient/module/player/Sneak",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/timer/TimerMode",
+      "superName": "com/doomsdayclient/module/player/Timer",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/xcarry/XCarryMode1_13",
+      "superName": "com/doomsdayclient/module/player/XCarry",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/xcarry/XCarryMode1_14",
+      "superName": "com/doomsdayclient/module/player/XCarry",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/xcarry/XCarryMode1_17",
+      "superName": "com/doomsdayclient/module/player/XCarry",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/player/xcarry/XCarryMode1_8",
+      "superName": "com/doomsdayclient/module/player/XCarry",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESP1_13",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESP1_14",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESP1_15",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESP1_21",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESP1_21_11",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESP1_21_2",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESP1_21_4",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESP1_21_5",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESP1_21_6",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESP1_21_9",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESP1_8",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESP26_1",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESP26_2",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESP26_3",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESPAdapter1_21",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESPAdapter1_21_11",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESPAdapter1_21_4",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESPAdapter26_1",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/ItemESPAdapter26_2",
+      "superName": "com/doomsdayclient/module/render/ItemESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/LogoutSpots1_13",
+      "superName": "com/doomsdayclient/module/render/LogoutSpots",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/LogoutSpots1_14",
+      "superName": "com/doomsdayclient/module/render/LogoutSpots",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/LogoutSpots1_17",
+      "superName": "com/doomsdayclient/module/render/LogoutSpots",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/LogoutSpots1_8",
+      "superName": "com/doomsdayclient/module/render/LogoutSpots",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/NameProtect1_13",
+      "superName": "com/doomsdayclient/module/render/NameProtect",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/NameProtect1_14",
+      "superName": "com/doomsdayclient/module/render/NameProtect",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/NameProtect1_17",
+      "superName": "com/doomsdayclient/module/render/NameProtect",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/NameProtect1_8_9",
+      "superName": "com/doomsdayclient/module/render/NameProtect",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/NameProtect1_9",
+      "superName": "com/doomsdayclient/module/render/NameProtect",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/NameTags1_13_1",
+      "superName": "com/doomsdayclient/module/render/NameTags",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/NameTags1_14",
+      "superName": "com/doomsdayclient/module/render/NameTags",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/NameTags1_17",
+      "superName": "com/doomsdayclient/module/render/NameTags",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/NameTags1_19_4",
+      "superName": "com/doomsdayclient/module/render/NameTags",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/NameTags1_8",
+      "superName": "com/doomsdayclient/module/render/NameTags",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/NoBadEffects1_13",
+      "superName": "com/doomsdayclient/module/render/NoBadEffects",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/NoBadEffects1_14",
+      "superName": "com/doomsdayclient/module/render/NoBadEffects",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/NoBadEffects1_9",
+      "superName": "com/doomsdayclient/module/render/NoBadEffects",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/Tracers1_13",
+      "superName": "com/doomsdayclient/module/render/Tracers",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/Tracers1_14",
+      "superName": "com/doomsdayclient/module/render/Tracers",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/Tracers1_17",
+      "superName": "com/doomsdayclient/module/render/Tracers",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/Tracers1_8",
+      "superName": "com/doomsdayclient/module/render/Tracers",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/Trajectories1_13",
+      "superName": "com/doomsdayclient/module/render/Trajectories",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/Trajectories1_14",
+      "superName": "com/doomsdayclient/module/render/Trajectories",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/Trajectories1_17",
+      "superName": "com/doomsdayclient/module/render/Trajectories",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/Trajectories1_8",
+      "superName": "com/doomsdayclient/module/render/Trajectories",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/Xray1_13_1",
+      "superName": "com/doomsdayclient/module/render/Xray",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/Xray1_14",
+      "superName": "com/doomsdayclient/module/render/Xray",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/Xray1_17",
+      "superName": "com/doomsdayclient/module/render/Xray",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/Xray1_21_2",
+      "superName": "com/doomsdayclient/module/render/Xray",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/Xray1_21_9",
+      "superName": "com/doomsdayclient/module/render/Xray",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/Xray1_8",
+      "superName": "com/doomsdayclient/module/render/Xray",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/antiinvis/AntiInvisAdapter1_13",
+      "superName": "com/doomsdayclient/module/render/AntiInvis",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/antiinvis/AntiInvisAdapter1_14",
+      "superName": "com/doomsdayclient/module/render/AntiInvis",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/antiinvis/AntiInvisAdapter1_17",
+      "superName": "com/doomsdayclient/module/render/AntiInvis",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/antiinvis/AntiInvisAdapter1_8",
+      "superName": "com/doomsdayclient/module/render/AntiInvis",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/blockesp/BlockESPAdapter1_13_1",
+      "superName": "com/doomsdayclient/module/render/BlockESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "matchesClientOptionsSnaps",
+          "descriptor": "(Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;Lnet/minecraft/obf/MC_CLASShB;Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;ILcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;ILcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;Ljava/lang/Object;Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;ZLcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;)Z"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/blockesp/BlockESPAdapter1_14",
+      "superName": "com/doomsdayclient/module/render/BlockESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "createInt",
+          "descriptor": "(Ljava/lang/Object;II)I"
+        },
+        {
+          "access": 9,
+          "name": "matchesMclB",
+          "descriptor": "(Lnet/minecraft/obf/MC_CLASSlB;IILjava/lang/Object;Lcom/doomsdayclient/mc/MinecraftBridge;Z)Z"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/blockesp/BlockESPAdapter1_15",
+      "superName": "com/doomsdayclient/module/render/BlockESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/blockesp/BlockESPAdapter1_17",
+      "superName": "com/doomsdayclient/module/render/BlockESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/blockesp/BlockESPAdapter1_18",
+      "superName": "com/doomsdayclient/module/render/BlockESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/blockesp/BlockESPAdapter1_8_9",
+      "superName": "com/doomsdayclient/module/render/BlockESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "matchesClientOptionsSnaps",
+          "descriptor": "(Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;Lcom/doomsdayclient/mc/target/EntityTargetMatcher;Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;ILcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;ILcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;Ljava/lang/Object;Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;ZLcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;)Z"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/blockesp/BlockESPAdapter1_9",
+      "superName": "com/doomsdayclient/module/render/BlockESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 9,
+          "name": "matchesClientOptionsSnaps",
+          "descriptor": "(Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;Lcom/doomsdayclient/mc/target/EntityTargetMatcher;Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;ILcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;ILcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;Ljava/lang/Object;Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;ZLcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;)Z"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/blockesp/BlockESPAdapterHandler1_17",
+      "superName": "com/doomsdayclient/module/render/BlockESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "createObject",
+          "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "access": 1,
+          "name": "getObject",
+          "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "access": 1,
+          "name": "getObject2",
+          "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+        },
+        {
+          "access": 9,
+          "name": "matchesClientOptionsSnaps",
+          "descriptor": "(Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;Lnet/minecraft/obf/MC_CLASSYD;Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;ILcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;ILcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;Ljava/lang/Object;Lcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;ZLcom/doomsdayclient/lifecycle/ClientOptionsSnapshot;)Z"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/brightness/BrightnessAdapter1_13",
+      "superName": "com/doomsdayclient/module/render/Brightness",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/brightness/BrightnessAdapter1_14",
+      "superName": "com/doomsdayclient/module/render/Brightness",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/brightness/BrightnessAdapter1_17",
+      "superName": "com/doomsdayclient/module/render/Brightness",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/brightness/BrightnessAdapter1_18",
+      "superName": "com/doomsdayclient/module/render/Brightness",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/brightness/BrightnessAdapter1_19",
+      "superName": "com/doomsdayclient/module/render/Brightness",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/brightness/BrightnessAdapter1_8_9",
+      "superName": "com/doomsdayclient/module/render/Brightness",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/brightness/BrightnessAdapter1_9",
+      "superName": "com/doomsdayclient/module/render/Brightness",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapter1_13",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapter1_14",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapter1_15",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapter1_17",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapter1_21",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapter1_21_11",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapter1_21_2",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapter1_21_4",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapter1_21_5",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapter1_21_6",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapter1_8_9",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapter1_9",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapter26_1",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapter26_2",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapter26_3",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapterHandler1_21",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapterHandler1_21_4",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/chams/ChamsAdapterHandler26_3",
+      "superName": "com/doomsdayclient/module/render/Chams",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapter1_13",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapter1_14",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapter1_15",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapter1_21",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapter1_21_11",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapter1_21_2",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapter1_21_4",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapter1_21_5",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapter1_21_6",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapter1_21_9",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapter1_8",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapter26_1",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapter26_2",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapter26_3",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapterHandler1_21",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapterHandler1_21_11",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapterHandler1_21_4",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapterHandler26_1",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/esp/ESPAdapterHandler26_2",
+      "superName": "com/doomsdayclient/module/render/ESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/nobadeffects/NoBadEffectsMode1_15",
+      "superName": "com/doomsdayclient/module/render/NoBadEffects",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/nobadeffects/NoBadEffectsMode1_15_2",
+      "superName": "com/doomsdayclient/module/render/NoBadEffects",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/nobadeffects/NoBadEffectsMode1_17",
+      "superName": "com/doomsdayclient/module/render/NoBadEffects",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/nobadeffects/NoBadEffectsMode1_8_9",
+      "superName": "com/doomsdayclient/module/render/NoBadEffects",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/nohurtcam/NoHurtCamMode1_13",
+      "superName": "com/doomsdayclient/module/render/NoHurtCam",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/nohurtcam/NoHurtCamMode1_14",
+      "superName": "com/doomsdayclient/module/render/NoHurtCam",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/nohurtcam/NoHurtCamMode1_17",
+      "superName": "com/doomsdayclient/module/render/NoHurtCam",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/nohurtcam/NoHurtCamMode1_8",
+      "superName": "com/doomsdayclient/module/render/NoHurtCam",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/projectilehelper/ProjectileHelperAdapter1_13",
+      "superName": "com/doomsdayclient/module/render/ProjectileHelper",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/projectilehelper/ProjectileHelperAdapter1_14",
+      "superName": "com/doomsdayclient/module/render/ProjectileHelper",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/projectilehelper/ProjectileHelperAdapter1_17",
+      "superName": "com/doomsdayclient/module/render/ProjectileHelper",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/projectilehelper/ProjectileHelperAdapter1_8",
+      "superName": "com/doomsdayclient/module/render/ProjectileHelper",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/projectiles/ProjectilesMode1_13",
+      "superName": "com/doomsdayclient/module/render/Projectiles",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/projectiles/ProjectilesMode1_14",
+      "superName": "com/doomsdayclient/module/render/Projectiles",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/projectiles/ProjectilesMode1_17",
+      "superName": "com/doomsdayclient/module/render/Projectiles",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/projectiles/ProjectilesMode1_8_9",
+      "superName": "com/doomsdayclient/module/render/Projectiles",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/projectiles/ProjectilesMode1_9",
+      "superName": "com/doomsdayclient/module/render/Projectiles",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPMode1_13",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPMode1_14",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPMode1_15",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPMode1_21",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPMode1_21_11",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPMode1_21_4",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPMode1_21_5",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPMode1_21_6",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPMode1_21_9",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPMode1_8",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPMode26_1",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPMode26_2",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPMode26_3",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPModeAdapter1_21_11",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPModeAdapter1_21_4",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPModeAdapter26_1",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPModeAdapter26_2",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/render/storageesp/StorageESPModeAdapter26_3",
+      "superName": "com/doomsdayclient/module/render/StorageESP",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/automine/AutoMineMode1_13",
+      "superName": "com/doomsdayclient/module/world/AutoMine",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/automine/AutoMineMode1_14",
+      "superName": "com/doomsdayclient/module/world/AutoMine",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/automine/AutoMineMode1_17",
+      "superName": "com/doomsdayclient/module/world/AutoMine",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/automine/AutoMineMode1_8_9",
+      "superName": "com/doomsdayclient/module/world/AutoMine",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/automine/AutoMineMode1_9",
+      "superName": "com/doomsdayclient/module/world/AutoMine",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/blockfixer/BlockFixerMode1_13",
+      "superName": "com/doomsdayclient/module/world/BlockFixer",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/blockfixer/BlockFixerMode1_14",
+      "superName": "com/doomsdayclient/module/world/BlockFixer",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/blockfixer/BlockFixerMode1_17",
+      "superName": "com/doomsdayclient/module/world/BlockFixer",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/blockfixer/BlockFixerMode1_8",
+      "superName": "com/doomsdayclient/module/world/BlockFixer",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/fastbreak/FastBreakMode1_13",
+      "superName": "com/doomsdayclient/module/world/FastBreak",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/fastbreak/FastBreakMode1_14",
+      "superName": "com/doomsdayclient/module/world/FastBreak",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/fastbreak/FastBreakMode1_17",
+      "superName": "com/doomsdayclient/module/world/FastBreak",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/fastbreak/FastBreakMode1_8_9",
+      "superName": "com/doomsdayclient/module/world/FastBreak",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/fastbreak/FastBreakMode1_9",
+      "superName": "com/doomsdayclient/module/world/FastBreak",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/fastplace/FastPlaceMode1_13",
+      "superName": "com/doomsdayclient/module/world/FastPlace",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/fastplace/FastPlaceMode1_14",
+      "superName": "com/doomsdayclient/module/world/FastPlace",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/fastplace/FastPlaceMode1_17",
+      "superName": "com/doomsdayclient/module/world/FastPlace",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/fastplace/FastPlaceMode1_8_9",
+      "superName": "com/doomsdayclient/module/world/FastPlace",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/fastplace/FastPlaceMode1_9",
+      "superName": "com/doomsdayclient/module/world/FastPlace",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/noglitchblock/NoGlitchBlockMode1_13",
+      "superName": "com/doomsdayclient/module/world/NoGlitchBlock",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/noglitchblock/NoGlitchBlockMode1_14",
+      "superName": "com/doomsdayclient/module/world/NoGlitchBlock",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/noglitchblock/NoGlitchBlockMode1_17",
+      "superName": "com/doomsdayclient/module/world/NoGlitchBlock",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/noglitchblock/NoGlitchBlockMode1_8_9",
+      "superName": "com/doomsdayclient/module/world/NoGlitchBlock",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/noglitchblock/NoGlitchBlockMode1_9",
+      "superName": "com/doomsdayclient/module/world/NoGlitchBlock",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/nuker/NukerMode1_13",
+      "superName": "com/doomsdayclient/module/world/Nuker",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "createInt",
+          "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)I"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/nuker/NukerMode1_14",
+      "superName": "com/doomsdayclient/module/world/Nuker",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "createInt",
+          "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)I"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/nuker/NukerMode1_17",
+      "superName": "com/doomsdayclient/module/world/Nuker",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "createInt",
+          "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)I"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/nuker/NukerMode1_8_9",
+      "superName": "com/doomsdayclient/module/world/Nuker",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/nuker/NukerMode1_9",
+      "superName": "com/doomsdayclient/module/world/Nuker",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/packetbreak/PacketBreakMode1_13",
+      "superName": "com/doomsdayclient/module/world/PacketBreak",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/packetbreak/PacketBreakMode1_14",
+      "superName": "com/doomsdayclient/module/world/PacketBreak",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/packetbreak/PacketBreakMode1_17",
+      "superName": "com/doomsdayclient/module/world/PacketBreak",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/packetbreak/PacketBreakMode1_8",
+      "superName": "com/doomsdayclient/module/world/PacketBreak",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/saverbreakblock/SaverBreakBlockMode1_13",
+      "superName": "com/doomsdayclient/module/world/SaverBreakBlock",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/saverbreakblock/SaverBreakBlockMode1_14",
+      "superName": "com/doomsdayclient/module/world/SaverBreakBlock",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/saverbreakblock/SaverBreakBlockMode1_17",
+      "superName": "com/doomsdayclient/module/world/SaverBreakBlock",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/saverbreakblock/SaverBreakBlockMode1_8",
+      "superName": "com/doomsdayclient/module/world/SaverBreakBlock",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/weather/WeatherMode1_13",
+      "superName": "com/doomsdayclient/module/world/Weather",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/weather/WeatherMode1_14",
+      "superName": "com/doomsdayclient/module/world/Weather",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/weather/WeatherMode1_17",
+      "superName": "com/doomsdayclient/module/world/Weather",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/weather/WeatherMode1_8",
+      "superName": "com/doomsdayclient/module/world/Weather",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/worldtime/WorldTimeMode",
+      "superName": "com/doomsdayclient/module/world/WorldTime",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        },
+        {
+          "access": 1,
+          "name": "createInt",
+          "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)I"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/worldtime/WorldTimeMode1_13",
+      "superName": "com/doomsdayclient/module/world/WorldTime",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/worldtime/WorldTimeMode1_14",
+      "superName": "com/doomsdayclient/module/world/WorldTime",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/worldtime/WorldTimeMode1_17",
+      "superName": "com/doomsdayclient/module/world/WorldTime",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/worldtime/WorldTimeMode1_21_2",
+      "superName": "com/doomsdayclient/module/world/WorldTime",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/worldtime/WorldTimeMode1_8",
+      "superName": "com/doomsdayclient/module/world/WorldTime",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    },
+    {
+      "version": 52,
+      "access": 33,
+      "name": "com/doomsdayclient/module/world/worldtime/WorldTimeMode26_1",
+      "superName": "com/doomsdayclient/module/world/WorldTime",
+      "methods": [
+        {
+          "access": 1,
+          "name": "<init>",
+          "descriptor": "()V"
+        }
+      ]
+    }
+  ]
+}

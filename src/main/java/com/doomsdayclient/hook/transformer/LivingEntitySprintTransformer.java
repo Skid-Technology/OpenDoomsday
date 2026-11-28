@@ -1,0 +1,202 @@
+package com.doomsdayclient.hook.transformer;
+
+import com.doomsdayclient.BootstrapContext;
+import com.doomsdayclient.DoomsDay;
+import com.doomsdayclient.MinecraftVersion;
+import com.doomsdayclient.hook.ClassTransformer;
+import com.doomsdayclient.hook.HookCallEmitter;
+import com.doomsdayclient.hook.HookRegistry;
+import com.doomsdayclient.lib.asm.ClassReader;
+import com.doomsdayclient.lib.asm.ClassWriter;
+import com.doomsdayclient.lib.asm.tree.ClassNode;
+import com.doomsdayclient.lib.asm.tree.InsnList;
+import com.doomsdayclient.lib.asm.tree.InsnNode;
+import com.doomsdayclient.lib.asm.tree.JumpInsnNode;
+import com.doomsdayclient.lib.asm.tree.LabelNode;
+import com.doomsdayclient.lib.asm.tree.MethodInsnNode;
+import com.doomsdayclient.lib.asm.tree.MethodNode;
+import com.doomsdayclient.lib.asm.tree.VarInsnNode;
+
+public final class LivingEntitySprintTransformer extends ClassTransformer {
+  public LivingEntitySprintTransformer(HookRegistry hookRegistry2, DoomsDay doomsDay2) {
+    super(
+        doomsDay2.clientState.minecraftVersion.matchesMinecraftVersion(
+                MinecraftVersion.V1_8, MinecraftVersion.V1_12_2)
+            ? doomsDay2.bootstrapContext.getClassMappings_1_12().mappedClass2
+            : (doomsDay2.clientState.minecraftVersion.matchesMinecraftVersion(
+                    MinecraftVersion.V1_13, MinecraftVersion.V1_13_2)
+                ? doomsDay2.bootstrapContext.getClassMappings_1_13().mappedClass2
+                : (doomsDay2.clientState.minecraftVersion.matchesMinecraftVersion(
+                        MinecraftVersion.V1_14, MinecraftVersion.V1_16_5)
+                    ? doomsDay2.bootstrapContext.getClassMappings_1_16().mappedClass81
+                    : (doomsDay2.clientState.minecraftVersion.matchesMinecraftVersion(
+                            MinecraftVersion.V1_17, MinecraftVersion.V26_3)
+                        ? doomsDay2.bootstrapContext.getClassMappings_1_8_().mappedClass95
+                        : null))),
+        hookRegistry2,
+        doomsDay2);
+  }
+
+  @Override
+  public final byte[] getByteArray(byte[] bytes) {
+    ClassReader classReader = new ClassReader(bytes);
+    ClassNode classNode = new ClassNode();
+    classReader.applyClassVisitor(classNode, 0);
+
+    for (int list12Index = 0; list12Index < classNode.list12.size(); list12Index++) {
+      MethodNode methodNode = (MethodNode) classNode.list12.get(list12Index);
+      DoomsDay doomsDay2 = super.doomsDay;
+      BootstrapContext bootstrapContext = super.doomsDay.bootstrapContext;
+      MinecraftVersion minecraftVersion;
+      if (((minecraftVersion = doomsDay2.clientState.minecraftVersion)
+              .matchesMinecraftVersion(MinecraftVersion.V1_8, MinecraftVersion.V1_12_2)
+          ? bootstrapContext
+              .getMethodMappings_1_13()
+              .mappedMethod86
+              .matchesString(methodNode.string, methodNode.string2)
+          : (minecraftVersion.matchesMinecraftVersion(
+                  MinecraftVersion.V1_13, MinecraftVersion.V1_13_2)
+              ? bootstrapContext
+                  .getMethodMappings_1_12()
+                  .mappedMethod78
+                  .matchesString(methodNode.string, methodNode.string2)
+              : (minecraftVersion.matchesMinecraftVersion(
+                      MinecraftVersion.V1_14, MinecraftVersion.V1_16_5)
+                  ? bootstrapContext
+                      .buildMethodMappings_1_1()
+                      .mappedMethod89
+                      .matchesString(methodNode.string, methodNode.string2)
+                  : (minecraftVersion.matchesMinecraftVersion(
+                          MinecraftVersion.V1_17, MinecraftVersion.V26_3)
+                      ? bootstrapContext
+                          .getMethodMappings_1_8()
+                          .mappedMethod61
+                          .matchesString(methodNode.string, methodNode.string2)
+                      : false))))) {
+        HookCallEmitter hookCallEmitter94 = super.hookRegistry.hookCallEmitter94;
+        InsnList insnList = new InsnList();
+        if (hookCallEmitter94.isActive()) {
+          int intValue = this.findInt(methodNode, insnList, hookCallEmitter94);
+          LabelNode labelNode = new LabelNode();
+          insnList.setAbstractInsnNode(new JumpInsnNode(198, labelNode));
+          insnList.setAbstractInsnNode(new VarInsnNode(25, intValue));
+          insnList.setAbstractInsnNode(new InsnNode(1));
+          insnList.setAbstractInsnNode(
+              new MethodInsnNode(
+                  185,
+                  "java/util/function/Function",
+                  "apply",
+                  "(Ljava/lang/Object;)Ljava/lang/Object;"));
+          insnList.setAbstractInsnNode(new JumpInsnNode(198, labelNode));
+          insnList.setAbstractInsnNode(new InsnNode(177));
+          insnList.setAbstractInsnNode(labelNode);
+        } else {
+          insnList.setAbstractInsnNode(this.getMethodInsnNode(hookCallEmitter94));
+          LabelNode labelNode2 = new LabelNode();
+          insnList.setAbstractInsnNode(new JumpInsnNode(153, labelNode2));
+          insnList.setAbstractInsnNode(new InsnNode(177));
+          insnList.setAbstractInsnNode(labelNode2);
+        }
+
+        methodNode.insnList.setInsnList(insnList);
+      } else {
+        doomsDay2 = super.doomsDay;
+        bootstrapContext = super.doomsDay.bootstrapContext;
+        MinecraftVersion minecraftVersion2;
+        if (((minecraftVersion2 = doomsDay2.clientState.minecraftVersion)
+                .matchesMinecraftVersion(MinecraftVersion.V1_8, MinecraftVersion.V1_12_2)
+            ? bootstrapContext
+                .getMethodMappings_1_13()
+                .mappedMethod87
+                .matchesString(methodNode.string, methodNode.string2)
+            : (minecraftVersion2.matchesMinecraftVersion(
+                    MinecraftVersion.V1_13, MinecraftVersion.V1_13_2)
+                ? bootstrapContext
+                    .getMethodMappings_1_12()
+                    .mappedMethod79
+                    .matchesString(methodNode.string, methodNode.string2)
+                : (minecraftVersion2.matchesMinecraftVersion(
+                        MinecraftVersion.V1_14, MinecraftVersion.V1_16_5)
+                    ? bootstrapContext
+                        .buildMethodMappings_1_1()
+                        .mappedMethod90
+                        .matchesString(methodNode.string, methodNode.string2)
+                    : (minecraftVersion2.matchesMinecraftVersion(
+                            MinecraftVersion.V1_17, MinecraftVersion.V26_3)
+                        ? bootstrapContext
+                            .getMethodMappings_1_8()
+                            .mappedMethod62
+                            .matchesString(methodNode.string, methodNode.string2)
+                        : false))))) {
+          HookCallEmitter hookCallEmitter96 = super.hookRegistry.hookCallEmitter96;
+          InsnList insnList2 = new InsnList();
+          if (hookCallEmitter96.isActive()) {
+            int intValue2 = this.findInt(methodNode, insnList2, hookCallEmitter96);
+            LabelNode labelNode3 = new LabelNode();
+            insnList2.setAbstractInsnNode(new JumpInsnNode(198, labelNode3));
+            insnList2.setAbstractInsnNode(new VarInsnNode(25, intValue2));
+            insnList2.setAbstractInsnNode(new InsnNode(1));
+            insnList2.setAbstractInsnNode(
+                new MethodInsnNode(
+                    185,
+                    "java/util/function/Function",
+                    "apply",
+                    "(Ljava/lang/Object;)Ljava/lang/Object;"));
+            insnList2.setAbstractInsnNode(new JumpInsnNode(198, labelNode3));
+            insnList2.setAbstractInsnNode(new InsnNode(177));
+            insnList2.setAbstractInsnNode(labelNode3);
+          } else {
+            insnList2.setAbstractInsnNode(this.getMethodInsnNode(hookCallEmitter96));
+            LabelNode labelNode4 = new LabelNode();
+            insnList2.setAbstractInsnNode(new JumpInsnNode(153, labelNode4));
+            insnList2.setAbstractInsnNode(new InsnNode(177));
+            insnList2.setAbstractInsnNode(labelNode4);
+          }
+
+          methodNode.insnList.setInsnList(insnList2);
+        } else {
+          doomsDay2 = super.doomsDay;
+          bootstrapContext = super.doomsDay.bootstrapContext;
+          if ((doomsDay2.clientState.minecraftVersion.matchesMinecraftVersion(
+                  MinecraftVersion.V1_8, MinecraftVersion.V1_8_9)
+              ? bootstrapContext
+                  .readMethodMappings_1_8()
+                  .mappedMethod3
+                  .matchesString(methodNode.string, methodNode.string2)
+              : false)) {
+            HookCallEmitter hookCallEmitter95 = super.hookRegistry.hookCallEmitter95;
+            InsnList insnList3 = new InsnList();
+            if (hookCallEmitter95.isActive()) {
+              int intValue3 = this.findInt(methodNode, insnList3, hookCallEmitter95);
+              LabelNode labelNode5 = new LabelNode();
+              insnList3.setAbstractInsnNode(new JumpInsnNode(198, labelNode5));
+              insnList3.setAbstractInsnNode(new VarInsnNode(25, intValue3));
+              insnList3.setAbstractInsnNode(new InsnNode(1));
+              insnList3.setAbstractInsnNode(
+                  new MethodInsnNode(
+                      185,
+                      "java/util/function/Function",
+                      "apply",
+                      "(Ljava/lang/Object;)Ljava/lang/Object;"));
+              insnList3.setAbstractInsnNode(new JumpInsnNode(198, labelNode5));
+              insnList3.setAbstractInsnNode(new InsnNode(177));
+              insnList3.setAbstractInsnNode(labelNode5);
+            } else {
+              insnList3.setAbstractInsnNode(this.getMethodInsnNode(hookCallEmitter95));
+              LabelNode labelNode6 = new LabelNode();
+              insnList3.setAbstractInsnNode(new JumpInsnNode(153, labelNode6));
+              insnList3.setAbstractInsnNode(new InsnNode(177));
+              insnList3.setAbstractInsnNode(labelNode6);
+            }
+
+            methodNode.insnList.setInsnList(insnList3);
+          }
+        }
+      }
+    }
+
+    ClassWriter classWriter = new ClassWriter(classReader, 2);
+    classNode.setClassWriter(classWriter);
+    return classWriter.getByteArray();
+  }
+}
